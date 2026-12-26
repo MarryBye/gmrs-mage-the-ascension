@@ -1,0 +1,219 @@
+# Übersetzungen für den Einstellungsbildschirm von Plasmo Voice (UTF-8).
+# Format: key=value. Zeilen mit # sind Kommentare. \n ist ein Zeilenumbruch in Tooltips.
+# %s, %1$s, %d und %% unverändert lassen.
+# Fehlende Schlüssel greifen auf den eingebauten Text zurück, dann auf Englisch.
+# Diese Datei löschen, um beim nächsten Start eine frische Kopie aus der Mod zu erhalten.
+# Servernachrichten werden in config/plasmovoice/languages/ übersetzt, nicht hier.
+
+# Bildschirm
+gui.plasmovoice.title=%1$s %2$s – Einstellungen
+gui.plasmovoice.toggle.microphone=Mikrofon umschalten\n%s
+gui.plasmovoice.toggle.voice=Sprachchat umschalten\n%s
+gui.plasmovoice.toggle.currently=Aktuell: %s
+gui.plasmovoice.toggle.enabled=AKTIVIERT
+gui.plasmovoice.toggle.disabled=DEAKTIVIERT
+gui.plasmovoice.toggle.on=An
+gui.plasmovoice.toggle.off=Aus
+gui.plasmovoice.not_available=Plasmo Voice ist auf diesem Server nicht installiert
+gui.plasmovoice.connecting=Verbindung zum UDP-Server wird hergestellt...
+gui.plasmovoice.cannot_connect_to_udp=Verbindung zum UDP-Server nicht möglich.\nDer UDP-Port ist höchstwahrscheinlich geschlossen. Siehe Wiki:\n%s
+message.plasmovoice.close=Schließen
+
+# Tab „Geräte“
+gui.plasmovoice.devices=Geräte
+gui.plasmovoice.devices.microphone=Mikrofon
+gui.plasmovoice.devices.activation_threshold=Aktivierungsschwelle
+gui.plasmovoice.devices.activation_threshold.tooltip=Wird nur verwendet, wenn die Aktivierungsart auf „Sprachaktivierung“ steht.\n\nStelle den Regler auf einen Wert, den deine Lautstärke nur beim Sprechen überschreitet.
+gui.plasmovoice.devices.not_available=Nicht verfügbar
+gui.plasmovoice.devices.microphone_volume=Mikrofonlautstärke
+gui.plasmovoice.devices.noise_suppression=Rauschunterdrückung
+gui.plasmovoice.devices.noise_suppression.tooltip=RNNoise-Rauschunterdrückung.\n\nNutzt ein neuronales Netz. Funktioniert gut, kann aber viel CPU-Leistung beanspruchen.\n\nGilt für dein Mikrofon.
+gui.plasmovoice.devices.stereo_capture=Stereo-Aufnahme
+gui.plasmovoice.devices.stereo_capture.tooltip=Nimmt den Ton in Stereo auf und wandelt ihn dann in Mono um.\nKann die Qualität verbessern, macht den Ton aber leiser.
+gui.plasmovoice.devices.disable_input_device=Eingabe deaktivieren
+gui.plasmovoice.devices.disable_input_device.tooltip=Deaktiviert die Verwendung jeglicher Mikrofone vollständig.\n\nNützlich, wenn Bluetooth-Kopfhörer das Mikrofon abschalten müssen, um im Stereomodus zu bleiben.
+gui.plasmovoice.devices.failed_to_initialize_microphone.tooltip=Mikrofon konnte nicht initialisiert werden\n%s\n\nWähle ein anderes Gerät oder klicke auf diese Schaltfläche, um unser Wiki mit möglichen Lösungen zu öffnen.
+gui.plasmovoice.devices.output=Ausgabe
+gui.plasmovoice.devices.output_device=Ausgabegerät
+gui.plasmovoice.devices.volume=Lautstärke
+gui.plasmovoice.devices.volume.tooltip=Eine Lautstärke über 100%% kann zu Verzerrungen führen.
+gui.plasmovoice.devices.occlusion=Schallabschirmung
+gui.plasmovoice.devices.occlusion.tooltip=Schickt einen Strahl von dir zu jeder Tonquelle und dämpft den Ton, wenn Blöcke im Weg sind.\n\nNützlich, wenn du Spieler in anderen Räumen nicht hören möchtest. Funktioniert aber nicht immer korrekt, daher am besten deaktiviert lassen, wenn du es nicht brauchst.
+gui.plasmovoice.devices.directional_sources=Richtwirkung
+gui.plasmovoice.devices.directional_sources.tooltip=Macht den Ton etwas leiser, wenn die Quelle nicht zu dir blickt und du außerhalb des eingestellten Winkels bist.\n\nGilt für die Spieler, die du hörst.
+gui.plasmovoice.devices.hrtf=HRTF
+gui.plasmovoice.devices.hrtf.tooltip=Verbessert die Genauigkeit der Audiopositionierung, sodass sich leichter erkennen lässt, woher ein Ton im 3D-Raum kommt.\n\nKann die Audioqualität leicht verringern.\n\nGilt für die Spieler, die du hörst.
+
+# Tab „Lautstärke“
+gui.plasmovoice.volume=Lautstärke
+gui.plasmovoice.volume.sources=Quellenlautstärke
+gui.plasmovoice.volume.players=Spielerlautstärke
+gui.plasmovoice.volume.players_search=Suchen...
+gui.plasmovoice.volume.voice_leveling=Lautstärkeausgleich
+gui.plasmovoice.volume.voice_leveling.tooltip=Dreht Spieler mit lauten Mikrofonen automatisch leiser und hebt leise Stimmen sanft an, sodass alle ungefähr gleich laut klingen.\n\nReichweite, Schallabschirmung und deine Spielerlautstärken wirken weiterhin zusätzlich.\n\nGilt für die Spieler, die du hörst.
+gui.plasmovoice.volume.voice_leveling_target=Zielpegel
+gui.plasmovoice.volume.voice_leveling_target.tooltip=Sprachpegel, auf den die Spieler angeglichen werden.\n\nHöher bedeutet lauter.
+
+# Tab „Aktivierung“
+gui.plasmovoice.activation=Aktivierung
+gui.plasmovoice.activation.type=Aktivierungsart
+gui.plasmovoice.activation.type_ptt=Push-to-Talk
+gui.plasmovoice.activation.type_voice=Sprachaktivierung
+gui.plasmovoice.activation.type_inherit=Übernehmen
+gui.plasmovoice.activation.toggle=„%s“ umschalten\n%s
+gui.plasmovoice.activation.distance=Reichweite (%s)
+gui.plasmovoice.activation.ptt_button=Push-to-Talk-Taste
+gui.plasmovoice.activation.toggle_button=Umschalttaste
+
+# Tab „Overlay“
+gui.plasmovoice.overlay=Overlay
+gui.plasmovoice.overlay.activation_icon=HUD-Symbol
+gui.plasmovoice.overlay.activation_icon_show=HUD-Symbol anzeigen
+gui.plasmovoice.overlay.activation_icon_position=HUD-Symbolposition
+gui.plasmovoice.overlay.activation_icon_position.choose=Symbolposition wählen
+gui.plasmovoice.overlay.hud_position.top_left=Oben links
+gui.plasmovoice.overlay.hud_position.top_center=Oben mittig
+gui.plasmovoice.overlay.hud_position.top_right=Oben rechts
+gui.plasmovoice.overlay.hud_position.bottom_left=Unten links
+gui.plasmovoice.overlay.hud_position.bottom_center=Unten mittig
+gui.plasmovoice.overlay.hud_position.bottom_right=Unten rechts
+gui.plasmovoice.overlay.source_icons=Entitätssymbole
+gui.plasmovoice.overlay.show_source_icons=Entitätssymbole anzeigen
+gui.plasmovoice.overlay.show_source_icons.hud=Nur GUI
+gui.plasmovoice.overlay.show_source_icons.always=Immer
+gui.plasmovoice.overlay.show_source_icons.hidden=Ausgeblendet
+gui.plasmovoice.overlay.enable=Overlay aktivieren
+gui.plasmovoice.overlay.position=Overlay-Position
+gui.plasmovoice.overlay.position.choose=Overlay-Position wählen
+gui.plasmovoice.overlay.style=Overlay-Stil
+gui.plasmovoice.overlay.style.name_skin=Name und Skin
+gui.plasmovoice.overlay.style.skin=Nur Skin
+gui.plasmovoice.overlay.style.name=Nur Name
+gui.plasmovoice.overlay.sources=Overlay-Quellen
+
+# Tab „Erweitert“
+gui.plasmovoice.advanced=Erweitert
+gui.plasmovoice.advanced.visual=Anzeige & Oberfläche
+gui.plasmovoice.advanced.visualize_voice_distance=Sprachreichweite anzeigen
+gui.plasmovoice.advanced.visualize_voice_distance_on_join=Beim Beitritt anzeigen
+gui.plasmovoice.advanced.audio_engine=Audio-Engine
+gui.plasmovoice.advanced.directional_sources_angle=Richtwirkungswinkel
+gui.plasmovoice.advanced.directional_sources_angle.tooltip=Der Winkel, innerhalb dessen du eine Quelle mit 100%% hörst, wenn „Richtwirkung“ aktiviert ist.\n\n360 hat denselben Effekt wie das Deaktivieren der Option.
+gui.plasmovoice.advanced.panning=Stereo-Positionierung
+gui.plasmovoice.advanced.adaptive_jitter_buffer=Adaptiver Jitter-Puffer
+gui.plasmovoice.advanced.adaptive_jitter_buffer.tooltip=Zeitbasierter Netzwerk-Jitter-Puffer, dessen Verzögerung sich an die Verbindungsqualität anpasst.\n\nAktiviere diese Option, falls du wegen einer schlechten Verbindung Audioartefakte hörst.
+gui.plasmovoice.advanced.exponential_volume=Exponentielle Lautstärke
+gui.plasmovoice.advanced.exponential_volume.volume_slider=Lautstärkeregler
+gui.plasmovoice.advanced.exponential_volume.distance_gain=Entfernungsdämpfung
+
+# Tab „Tasten“
+gui.plasmovoice.hotkeys=Tasten
+gui.plasmovoice.hotkeys.none=Keine
+key.plasmovoice.general=Allgemein
+key.plasmovoice.general.mute_microphone=Mikrofon stummschalten
+key.plasmovoice.general.disable_voice=Sprachchat deaktivieren
+key.plasmovoice.general.action=Aktionstaste
+key.plasmovoice.occlusion=Schallabschirmung
+key.plasmovoice.occlusion.toggle=Schallabschirmung umschalten
+key.plasmovoice.distance=Sprachreichweite (%s)
+key.plasmovoice.distance.increase=Reichweite erhöhen
+key.plasmovoice.distance.decrease=Reichweite verringern
+
+# Groups tab
+gui.plasmovoice.groups=Gruppen
+gui.plasmovoice.groups.loading=Gruppen werden geladen...
+gui.plasmovoice.groups.unavailable=Gruppen sind auf diesem Server nicht verfügbar.
+gui.plasmovoice.groups.status.waiting=Warte auf den Server...
+gui.plasmovoice.groups.status.timeout=Keine Antwort vom Server
+gui.plasmovoice.groups.name_length=Der Name muss %s-%s Zeichen lang sein.
+gui.plasmovoice.groups.pick_first=Wähle zuerst einen Spieler.
+gui.plasmovoice.groups.pick=Spieler wählen
+gui.plasmovoice.groups.create_button=Gruppe erstellen
+gui.plasmovoice.groups.available=Verfügbare Gruppen
+gui.plasmovoice.groups.available.truncated=%s von %s Gruppen angezeigt
+gui.plasmovoice.groups.empty=Es gibt noch keine Gruppen. Erstelle die erste!
+gui.plasmovoice.groups.browse_denied=Du darfst keine Gruppen durchsuchen.
+gui.plasmovoice.groups.join=Beitreten
+gui.plasmovoice.groups.cancel=Abbrechen
+gui.plasmovoice.groups.tip.id=ID: %s
+gui.plasmovoice.groups.tip.owner=Besitzer: %s
+gui.plasmovoice.groups.tip.no_owner=Kein Besitzer
+gui.plasmovoice.groups.tip.online=Online: %s von %s
+gui.plasmovoice.groups.tip.password=Passwortgeschützt
+gui.plasmovoice.groups.tip.persistent=Dauerhaft
+gui.plasmovoice.groups.reason.busy=Der Server antwortet noch.
+gui.plasmovoice.groups.reason.no_permission=Dafür fehlt dir die Berechtigung.
+gui.plasmovoice.groups.reason.not_joinable=Du kannst dieser Gruppe nicht beitreten (gebannt oder keine Berechtigung).
+gui.plasmovoice.groups.reason.self=Das geht bei dir selbst nicht.
+gui.plasmovoice.groups.reason.offline=Der Spieler muss online sein.
+gui.plasmovoice.groups.reason.no_candidates=Es gibt niemanden zur Auswahl.
+gui.plasmovoice.groups.reason.no_password=Diese Gruppe hat kein Passwort.
+gui.plasmovoice.groups.create.title=Gruppe erstellen
+gui.plasmovoice.groups.create.name=Name
+gui.plasmovoice.groups.create.name.hint=Standardname
+gui.plasmovoice.groups.create.name.tooltip=Leer lassen, um einen Standardnamen zu erhalten.
+gui.plasmovoice.groups.create.password=Passwort
+gui.plasmovoice.groups.create.password.hint=Keins
+gui.plasmovoice.groups.create.password.tooltip=Optional. Spieler brauchen es zum Beitreten.
+gui.plasmovoice.groups.create.persistent=Dauerhaft
+gui.plasmovoice.groups.create.persistent.tooltip=Eine dauerhafte Gruppe bleibt bestehen, auch wenn alle gegangen sind.
+gui.plasmovoice.groups.create.permissions=Berechtigungen
+gui.plasmovoice.groups.create.permissions.hint=recht.a, recht.b
+gui.plasmovoice.groups.create.permissions.tooltip=Durch Kommas getrennt. Zum Beitreten sind alle nötig.
+gui.plasmovoice.groups.create.submit=Erstellen
+gui.plasmovoice.groups.join.title=Gruppe beitreten
+gui.plasmovoice.groups.join.prompt=„%s“ ist passwortgeschützt.
+gui.plasmovoice.groups.join.password=Passwort
+gui.plasmovoice.groups.join.password.hint=Passwort eingeben
+gui.plasmovoice.groups.join.submit=Beitreten
+gui.plasmovoice.groups.current=Aktuelle Gruppe
+gui.plasmovoice.groups.current.permissions=Nötige Berechtigungen: %s
+gui.plasmovoice.groups.leave=Gruppe verlassen
+gui.plasmovoice.groups.members=Mitglieder (%s online, %s gesamt)
+gui.plasmovoice.groups.member.you=%s (du)
+gui.plasmovoice.groups.member.owner=Besitzer
+gui.plasmovoice.groups.member.online=Online
+gui.plasmovoice.groups.member.offline=Offline
+gui.plasmovoice.groups.member.speaking=Spricht
+gui.plasmovoice.groups.kick=Kicken
+gui.plasmovoice.groups.ban=Bannen
+gui.plasmovoice.groups.invite=Spieler einladen
+gui.plasmovoice.groups.invite.player=Spieler
+gui.plasmovoice.groups.invite.none=Keine Spieler
+gui.plasmovoice.groups.invite.submit=Einladen
+gui.plasmovoice.groups.invite.tooltip=Lädt einen Spieler mit Voicechat, der online ist, in diese Gruppe ein.
+gui.plasmovoice.groups.settings=Gruppeneinstellungen
+gui.plasmovoice.groups.settings.name=Name
+gui.plasmovoice.groups.settings.password=Passwort
+gui.plasmovoice.groups.settings.password.hint=Neues Passwort
+gui.plasmovoice.groups.settings.password.tooltip=Neues Passwort setzen oder das aktuelle entfernen.
+gui.plasmovoice.groups.settings.persistent=Dauerhaft
+gui.plasmovoice.groups.settings.permissions=Berechtigungen
+gui.plasmovoice.groups.save=Speichern
+gui.plasmovoice.groups.set=Setzen
+gui.plasmovoice.groups.clear=Löschen
+gui.plasmovoice.groups.banned=Gebannte Spieler
+gui.plasmovoice.groups.unban=Entbannen
+gui.plasmovoice.groups.manage=Gruppe verwalten
+gui.plasmovoice.groups.transfer=Übertragen an
+gui.plasmovoice.groups.transfer.submit=Übertragen
+gui.plasmovoice.groups.transfer.tooltip=Macht ein anderes Mitglied, das online ist, zum Besitzer.
+gui.plasmovoice.groups.delete=Gruppe löschen
+gui.plasmovoice.groups.delete.confirm=Zum Bestätigen erneut klicken
+
+# Group overlay (Overlay tab)
+gui.plasmovoice.overlay.group_category=Gruppen-Overlay
+gui.plasmovoice.overlay.group_visibility=Sichtbarkeit des Gruppen-Overlays
+gui.plasmovoice.overlay.group_visibility.tooltip=Wann deine aktuelle Gruppe und ihre Mitglieder, die online sind, auf dem Bildschirm angezeigt werden.
+gui.plasmovoice.overlay.group_visibility.off=Aus
+gui.plasmovoice.overlay.group_visibility.always=Immer
+gui.plasmovoice.overlay.group_visibility.others_online=Wenn andere Mitglieder online sind
+gui.plasmovoice.overlay.group_style=Overlay-Stil
+gui.plasmovoice.overlay.group_opacity=Hintergrund-Deckkraft
+gui.plasmovoice.overlay.group_position=Overlay-Position
+gui.plasmovoice.overlay.group_position.edit=Position ändern
+gui.plasmovoice.overlay.group_reset=Zurücksetzen
+gui.plasmovoice.overlay.group_done=Fertig
+gui.plasmovoice.overlay.group_edit.title=Position des Gruppen-Overlays
+gui.plasmovoice.overlay.group_edit.hint=Zum Verschieben das Overlay ziehen. Esc bricht ab.
+gui.plasmovoice.overlay.group_more=+%d weitere

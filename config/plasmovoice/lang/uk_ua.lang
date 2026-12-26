@@ -1,0 +1,219 @@
+# Переклади екрана налаштувань Plasmo Voice (UTF-8).
+# Формат: key=value. Рядки, що починаються з #, — коментарі. \n — розрив рядка в підказках.
+# Не змінюйте %s, %1$s, %d та %%.
+# Відсутні ключі беруться з вбудованого тексту, а потім з англійської.
+# Видаліть цей файл, щоб під час наступного запуску отримати свіжу копію з модифікації.
+# Повідомлення сервера перекладаються в config/plasmovoice/languages/, а не тут.
+
+# Екран
+gui.plasmovoice.title=Налаштування %1$s %2$s
+gui.plasmovoice.toggle.microphone=Перемкнути мікрофон\n%s
+gui.plasmovoice.toggle.voice=Перемкнути голосовий чат\n%s
+gui.plasmovoice.toggle.currently=Зараз: %s
+gui.plasmovoice.toggle.enabled=УВІМКНЕНО
+gui.plasmovoice.toggle.disabled=ВИМКНЕНО
+gui.plasmovoice.toggle.on=Увімк.
+gui.plasmovoice.toggle.off=Вимк.
+gui.plasmovoice.not_available=На цьому сервері не встановлено Plasmo Voice
+gui.plasmovoice.connecting=Підключення до UDP-сервера...
+gui.plasmovoice.cannot_connect_to_udp=Не вдалося підключитися до UDP-сервера.\nНайімовірніше, UDP-порт закрито. Докладніше у вікі:\n%s
+message.plasmovoice.close=Закрити
+
+# Вкладка «Пристрої»
+gui.plasmovoice.devices=Пристрої
+gui.plasmovoice.devices.microphone=Мікрофон
+gui.plasmovoice.devices.activation_threshold=Поріг активації
+gui.plasmovoice.devices.activation_threshold.tooltip=Використовується лише тоді, коли обрано тип активації «Активація голосом».\n\nВстановіть повзунок на рівень, який ваша гучність перевищує, лише коли ви говорите.
+gui.plasmovoice.devices.not_available=Недоступно
+gui.plasmovoice.devices.microphone_volume=Гучність мікрофона
+gui.plasmovoice.devices.noise_suppression=Придушення шуму
+gui.plasmovoice.devices.noise_suppression.tooltip=Придушення шуму RNNoise.\n\nВикористовує нейромережу. Працює добре, але може сильно навантажувати процесор.\n\nЗастосовується до вашого мікрофона.
+gui.plasmovoice.devices.stereo_capture=Стереозахоплення
+gui.plasmovoice.devices.stereo_capture.tooltip=Захоплює звук у стерео, а потім перетворює його на моно.\nМоже покращити якість, але робить звук тихішим.
+gui.plasmovoice.devices.disable_input_device=Вимкнути введення звуку
+gui.plasmovoice.devices.disable_input_device.tooltip=Повністю вимикає використання будь-якого мікрофона.\n\nКорисно, коли Bluetooth-навушникам потрібно вимкнути мікрофон, щоб залишатися в стереорежимі.
+gui.plasmovoice.devices.failed_to_initialize_microphone.tooltip=Не вдалося ініціалізувати мікрофон\n%s\n\nОберіть інший пристрій або натисніть цю кнопку, щоб відкрити нашу вікі з можливими розв'язками.
+gui.plasmovoice.devices.output=Виведення
+gui.plasmovoice.devices.output_device=Пристрій виведення
+gui.plasmovoice.devices.volume=Гучність
+gui.plasmovoice.devices.volume.tooltip=Гучність понад 100%% може спричинити спотворення.
+gui.plasmovoice.devices.occlusion=Приглушення блоками
+gui.plasmovoice.devices.occlusion.tooltip=Спрямовує промінь від вас до кожного джерела звуку й приглушує звук, якщо на шляху є блоки.\n\nКорисно, якщо ви не хочете чути людей в інших кімнатах, але працює не завжди коректно, тож тримайте параметр вимкненим, коли він не потрібен.
+gui.plasmovoice.devices.directional_sources=Спрямовані джерела
+gui.plasmovoice.devices.directional_sources.tooltip=Трохи приглушує звук, якщо джерело повернуте не до вас і ви перебуваєте поза заданим кутом.\n\nЗастосовується до гравців, яких ви чуєте.
+gui.plasmovoice.devices.hrtf=HRTF
+gui.plasmovoice.devices.hrtf.tooltip=Підвищує точність позиціонування звуку, допомагаючи зрозуміти, звідки він лунає в тривимірному просторі.\n\nМоже трохи погіршити якість звуку.\n\nЗастосовується до гравців, яких ви чуєте.
+
+# Вкладка «Гучність»
+gui.plasmovoice.volume=Гучність
+gui.plasmovoice.volume.sources=Гучність джерел
+gui.plasmovoice.volume.players=Гучність гравців
+gui.plasmovoice.volume.players_search=Пошук...
+gui.plasmovoice.volume.voice_leveling=Вирівнювання голосів
+gui.plasmovoice.volume.voice_leveling.tooltip=Автоматично знижує гучність гравців із гучними мікрофонами та плавно підсилює тихих, щоб усі звучали приблизно однаково гучно.\n\nДальність, приглушення блоками та задана вами гучність гравців продовжують діяти поверх цього.\n\nЗастосовується до гравців, яких ви чуєте.
+gui.plasmovoice.volume.voice_leveling_target=Цільовий рівень
+gui.plasmovoice.volume.voice_leveling_target.tooltip=Рівень мовлення, до якого вирівнюються гравці.\n\nЧим вище, тим гучніше.
+
+# Вкладка «Активація»
+gui.plasmovoice.activation=Активація
+gui.plasmovoice.activation.type=Тип активації
+gui.plasmovoice.activation.type_ptt=Натисни й говори
+gui.plasmovoice.activation.type_voice=Активація голосом
+gui.plasmovoice.activation.type_inherit=Успадковувати
+gui.plasmovoice.activation.toggle=Перемкнути «%s»\n%s
+gui.plasmovoice.activation.distance=%s: дальність
+gui.plasmovoice.activation.ptt_button=Кнопка для розмови
+gui.plasmovoice.activation.toggle_button=Кнопка перемикання
+
+# Вкладка «Оверлей»
+gui.plasmovoice.overlay=Оверлей
+gui.plasmovoice.overlay.activation_icon=Значок HUD
+gui.plasmovoice.overlay.activation_icon_show=Показувати значок HUD
+gui.plasmovoice.overlay.activation_icon_position=Позиція значка HUD
+gui.plasmovoice.overlay.activation_icon_position.choose=Оберіть позицію значка
+gui.plasmovoice.overlay.hud_position.top_left=Угорі ліворуч
+gui.plasmovoice.overlay.hud_position.top_center=Угорі по центру
+gui.plasmovoice.overlay.hud_position.top_right=Угорі праворуч
+gui.plasmovoice.overlay.hud_position.bottom_left=Внизу ліворуч
+gui.plasmovoice.overlay.hud_position.bottom_center=Внизу по центру
+gui.plasmovoice.overlay.hud_position.bottom_right=Внизу праворуч
+gui.plasmovoice.overlay.source_icons=Значки сутностей
+gui.plasmovoice.overlay.show_source_icons=Показувати значки
+gui.plasmovoice.overlay.show_source_icons.hud=Лише в GUI
+gui.plasmovoice.overlay.show_source_icons.always=Завжди
+gui.plasmovoice.overlay.show_source_icons.hidden=Приховано
+gui.plasmovoice.overlay.enable=Увімкнути оверлей
+gui.plasmovoice.overlay.position=Позиція оверлею
+gui.plasmovoice.overlay.position.choose=Оберіть позицію оверлею
+gui.plasmovoice.overlay.style=Стиль оверлею
+gui.plasmovoice.overlay.style.name_skin=Ім'я та скін
+gui.plasmovoice.overlay.style.skin=Лише скін
+gui.plasmovoice.overlay.style.name=Лише ім'я
+gui.plasmovoice.overlay.sources=Джерела оверлею
+
+# Вкладка «Додатково»
+gui.plasmovoice.advanced=Додатково
+gui.plasmovoice.advanced.visual=Вигляд та інтерфейс
+gui.plasmovoice.advanced.visualize_voice_distance=Показ дальності голосу
+gui.plasmovoice.advanced.visualize_voice_distance_on_join=Показ під час входу
+gui.plasmovoice.advanced.audio_engine=Звуковий рушій
+gui.plasmovoice.advanced.directional_sources_angle=Кут спрямованості
+gui.plasmovoice.advanced.directional_sources_angle.tooltip=Кут, у межах якого ви чуєте джерело на 100%%, коли ввімкнено спрямовані джерела.\n\nЗначення 360 рівнозначне вимкненню параметра.
+gui.plasmovoice.advanced.panning=Стереопанорама
+gui.plasmovoice.advanced.adaptive_jitter_buffer=Адаптивний джитер-буфер
+gui.plasmovoice.advanced.adaptive_jitter_buffer.tooltip=Мережевий джитер-буфер на основі часу, затримка якого підлаштовується під якість з'єднання.\n\nСпробуйте ввімкнути цей параметр, якщо чуєте артефакти звуку через погане з'єднання.
+gui.plasmovoice.advanced.exponential_volume=Експоненційна гучність
+gui.plasmovoice.advanced.exponential_volume.volume_slider=Повзунок гучності
+gui.plasmovoice.advanced.exponential_volume.distance_gain=Згасання за відстанню
+
+# Вкладка «Клавіші»
+gui.plasmovoice.hotkeys=Клавіші
+gui.plasmovoice.hotkeys.none=Немає
+key.plasmovoice.general=Загальні
+key.plasmovoice.general.mute_microphone=Вимкнути мікрофон
+key.plasmovoice.general.disable_voice=Вимкнути голосовий чат
+key.plasmovoice.general.action=Кнопка дії
+key.plasmovoice.occlusion=Приглушення блоками
+key.plasmovoice.occlusion.toggle=Увімк./вимк. приглушення блоками
+key.plasmovoice.distance=%s: дальність голосу
+key.plasmovoice.distance.increase=Збільшити дальність голосу
+key.plasmovoice.distance.decrease=Зменшити дальність голосу
+
+# Groups tab
+gui.plasmovoice.groups=Групи
+gui.plasmovoice.groups.loading=Завантаження груп...
+gui.plasmovoice.groups.unavailable=На цьому сервері групи недоступні.
+gui.plasmovoice.groups.status.waiting=Очікування сервера...
+gui.plasmovoice.groups.status.timeout=Сервер не відповідає
+gui.plasmovoice.groups.name_length=Довжина назви: від %s до %s символів.
+gui.plasmovoice.groups.pick_first=Спершу виберіть гравця.
+gui.plasmovoice.groups.pick=Виберіть гравця
+gui.plasmovoice.groups.create_button=Створити групу
+gui.plasmovoice.groups.available=Доступні групи
+gui.plasmovoice.groups.available.truncated=Показано груп: %s з %s
+gui.plasmovoice.groups.empty=Груп ще немає. Створіть першу!
+gui.plasmovoice.groups.browse_denied=У вас немає прав на перегляд груп.
+gui.plasmovoice.groups.join=Увійти
+gui.plasmovoice.groups.cancel=Скасувати
+gui.plasmovoice.groups.tip.id=ID: %s
+gui.plasmovoice.groups.tip.owner=Власник: %s
+gui.plasmovoice.groups.tip.no_owner=Немає власника
+gui.plasmovoice.groups.tip.online=У мережі: %s з %s
+gui.plasmovoice.groups.tip.password=Захищена паролем
+gui.plasmovoice.groups.tip.persistent=Постійна
+gui.plasmovoice.groups.reason.busy=Очікується відповідь сервера.
+gui.plasmovoice.groups.reason.no_permission=У вас немає прав на цю дію.
+gui.plasmovoice.groups.reason.not_joinable=Ви не можете увійти до цієї групи (бан або немає прав).
+gui.plasmovoice.groups.reason.self=Не можна зробити це із самим собою.
+gui.plasmovoice.groups.reason.offline=Гравець має бути в мережі.
+gui.plasmovoice.groups.reason.no_candidates=Немає кого вибирати.
+gui.plasmovoice.groups.reason.no_password=Ця група не має пароля.
+gui.plasmovoice.groups.create.title=Створення групи
+gui.plasmovoice.groups.create.name=Назва
+gui.plasmovoice.groups.create.name.hint=Типова назва
+gui.plasmovoice.groups.create.name.tooltip=Залиште порожнім, щоб отримати типову назву.
+gui.plasmovoice.groups.create.password=Пароль
+gui.plasmovoice.groups.create.password.hint=Без пароля
+gui.plasmovoice.groups.create.password.tooltip=Необов'язково. Потрібен гравцям для входу.
+gui.plasmovoice.groups.create.persistent=Постійна
+gui.plasmovoice.groups.create.persistent.tooltip=Постійна група залишається, навіть коли всі вийшли.
+gui.plasmovoice.groups.create.permissions=Права
+gui.plasmovoice.groups.create.permissions.hint=право.а, право.б
+gui.plasmovoice.groups.create.permissions.tooltip=Через кому. Для входу потрібні всі ці права.
+gui.plasmovoice.groups.create.submit=Створити
+gui.plasmovoice.groups.join.title=Вхід до групи
+gui.plasmovoice.groups.join.prompt=Група «%s» захищена паролем.
+gui.plasmovoice.groups.join.password=Пароль
+gui.plasmovoice.groups.join.password.hint=Введіть пароль
+gui.plasmovoice.groups.join.submit=Увійти
+gui.plasmovoice.groups.current=Поточна група
+gui.plasmovoice.groups.current.permissions=Потрібні права: %s
+gui.plasmovoice.groups.leave=Покинути групу
+gui.plasmovoice.groups.members=Учасники (у мережі %s, усього %s)
+gui.plasmovoice.groups.member.you=%s (ви)
+gui.plasmovoice.groups.member.owner=Власник
+gui.plasmovoice.groups.member.online=У мережі
+gui.plasmovoice.groups.member.offline=Не в мережі
+gui.plasmovoice.groups.member.speaking=Говорить
+gui.plasmovoice.groups.kick=Вигнати
+gui.plasmovoice.groups.ban=Бан
+gui.plasmovoice.groups.invite=Запросити гравця
+gui.plasmovoice.groups.invite.player=Гравець
+gui.plasmovoice.groups.invite.none=Немає гравців
+gui.plasmovoice.groups.invite.submit=Запросити
+gui.plasmovoice.groups.invite.tooltip=Запросити до групи гравця з голосовим чатом, який зараз у мережі.
+gui.plasmovoice.groups.settings=Налаштування групи
+gui.plasmovoice.groups.settings.name=Назва
+gui.plasmovoice.groups.settings.password=Пароль
+gui.plasmovoice.groups.settings.password.hint=Новий пароль
+gui.plasmovoice.groups.settings.password.tooltip=Задайте новий пароль або приберіть поточний.
+gui.plasmovoice.groups.settings.persistent=Постійна
+gui.plasmovoice.groups.settings.permissions=Права
+gui.plasmovoice.groups.save=Зберегти
+gui.plasmovoice.groups.set=Задати
+gui.plasmovoice.groups.clear=Прибрати
+gui.plasmovoice.groups.banned=Заблоковані
+gui.plasmovoice.groups.unban=Розбанити
+gui.plasmovoice.groups.manage=Керування групою
+gui.plasmovoice.groups.transfer=Передати
+gui.plasmovoice.groups.transfer.submit=Передати
+gui.plasmovoice.groups.transfer.tooltip=Зробити власником іншого учасника, який у мережі.
+gui.plasmovoice.groups.delete=Видалити групу
+gui.plasmovoice.groups.delete.confirm=Натисніть ще раз
+
+# Group overlay (Overlay tab)
+gui.plasmovoice.overlay.group_category=Оверлей групи
+gui.plasmovoice.overlay.group_visibility=Видимість оверлея групи
+gui.plasmovoice.overlay.group_visibility.tooltip=Коли показувати на екрані вашу поточну групу та учасників у мережі.
+gui.plasmovoice.overlay.group_visibility.off=Вимк.
+gui.plasmovoice.overlay.group_visibility.always=Завжди
+gui.plasmovoice.overlay.group_visibility.others_online=Коли в мережі інші учасники
+gui.plasmovoice.overlay.group_style=Стиль оверлею
+gui.plasmovoice.overlay.group_opacity=Непрозорість фону
+gui.plasmovoice.overlay.group_position=Розташування оверлея
+gui.plasmovoice.overlay.group_position.edit=Змінити розташування
+gui.plasmovoice.overlay.group_reset=Скинути
+gui.plasmovoice.overlay.group_done=Готово
+gui.plasmovoice.overlay.group_edit.title=Розташування оверлея групи
+gui.plasmovoice.overlay.group_edit.hint=Перетягніть оверлей мишею. Esc скасовує зміни.
+gui.plasmovoice.overlay.group_more=ще +%d

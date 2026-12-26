@@ -1,0 +1,28 @@
+# Local instance / player files
+options.txt
+optionsnf.txt
+optionsof.txt
+servers.dat
+usernamecache.json
+BotaniaVars.dat
+icon.png
+autoupdater-state.json
+config/autoupdater.cfg
+
+# Files > 100 MB (served from GitHub Releases via pack-rules.json externalFiles)
+mods/RetroMCRenewed-*.jar
+
+# Runtime directories
+logs/
+saves/
+crash-reports/
+screenshots/
+schematics/
+journeymap/
+xaero/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.autoupdater.tmp

@@ -1,0 +1,198 @@
+name: Auto-generate Modpack manifest.json
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'mods/**'
+      - 'config/**'
+      - 'resourcepacks/**'
+      - 'shaderpacks/**'
+      - 'scripts/**'
+      - 'pack-rules.json'
+      - 'version.txt'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pack repository
+        uses: actions/checkout@v4
+
+      - name: Generate manifest.json with SHA-256 hashes & version bump
+        run: |
+          python3 - << 'EOF'
+          import fnmatch, hashlib, json, os, re
+          from datetime import datetime, timezone
+
+          ROOT = os.getcwd()
+          RULES_FILE = os.path.join(ROOT, "pack-rules.json")
+          MANIFEST_FILE = os.path.join(ROOT, "manifest.json")
+          VERSION_TXT = os.path.join(ROOT, "version.txt")
+
+          rules = {}
+          if os.path.isfile(RULES_FILE):
+              with open(RULES_FILE, "r", encoding="utf-8") as f:
+                  rules = json.load(f)
+
+          prev = None
+          if os.path.isfile(MANIFEST_FILE):
+              with open(MANIFEST_FILE, "r", encoding="utf-8") as f:
+                  prev = json.load(f)
+
+          managed_dirs = rules.get("managedDirs", ["mods", "config", "resourcepacks", "shaderpacks"])
+          strict_dirs = rules.get("strictDirs", ["mods"])
+          client_patterns = rules.get("clientOnlyPatterns", ["resourcepacks/**", "shaderpacks/**"])
+          server_patterns = rules.get("serverOnlyPatterns", [])
+          create_only_patterns = rules.get("createOnlyPatterns", [])
+          ignore_patterns = rules.get("ignorePatterns", ["**/.gitkeep", "**/.DS_Store", "**/Thumbs.db"])
+          url_overrides = rules.get("urlOverrides", {})
+
+          def match_glob(path, pattern):
+              # Convert glob with ** to regex
+              regex = "^"
+              i = 0
+              while i < len(pattern):
+                  c = pattern[i]
+                  if c == "*":
+                      if i + 1 < len(pattern) and pattern[i + 1] == "*":
+                          if i + 2 < len(pattern) and pattern[i + 2] == "/":
+                              regex += "(?:.*/)?"
+                              i += 3
+                          else:
+                              regex += ".*"
+                              i += 2
+                      else:
+                          regex += "[^/]*"
+                          i += 1
+                  elif c == "?":
+                      regex += "[^/]"
+                      i += 1
+                  else:
+                      regex += re.escape(c)
+                      i += 1
+              regex += "$"
+              return re.match(regex, path, re.IGNORECASE) is not None
+
+          def match_any(path, patterns):
+              return any(match_glob(path, p) for p in patterns)
+
+          def sha256_file(filepath):
+              h = hashlib.sha256()
+              with open(filepath, "rb") as f:
+                  for chunk in iter(lambda: f.read(65536), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          scanned = []
+          for d in managed_dirs:
+              full_dir = os.path.join(ROOT, d)
+              if not os.path.isdir(full_dir):
+                  continue
+              for dirpath, _, filenames in os.walk(full_dir):
+                  for fn in filenames:
+                      abs_path = os.path.join(dirpath, fn)
+                      rel_path = os.path.relpath(abs_path, ROOT).replace("\\", "/")
+                      if match_any(rel_path, ignore_patterns):
+                          continue
+                      if match_any(rel_path, server_patterns):
+                          side = "server"
+                      elif match_any(rel_path, client_patterns):
+                          side = "client"
+                      else:
+                          side = "both"
+                      policy = "create_only" if match_any(rel_path, create_only_patterns) else "overwrite"
+                      entry = {
+                          "path": rel_path,
+                          "sha256": sha256_file(abs_path),
+                          "size": os.path.getsize(abs_path),
+                          "side": side,
+                          "policy": policy,
+                      }
+                      if rel_path in url_overrides and url_overrides[rel_path]:
+                          entry["url"] = url_overrides[rel_path]
+                      scanned.append(entry)
+
+          for ext in rules.get("externalFiles", []):
+              if ext.get("path") and ext.get("url") and ext.get("sha256"):
+                  scanned.append({
+                      "path": ext["path"].replace("\\", "/").lstrip("/"),
+                      "sha256": ext["sha256"].lower(),
+                      "size": int(ext.get("size", 0)),
+                      "side": ext.get("side", "client"),
+                      "policy": ext.get("policy", "overwrite"),
+                      "url": ext["url"],
+                  })
+
+          scanned.sort(key=lambda x: x["path"])
+
+          prev_files = {x["path"]: x for x in (prev.get("files", []) if prev else [])}
+          next_files = {x["path"]: x for x in scanned}
+
+          added = sum(1 for p in next_files if p not in prev_files)
+          removed = sum(1 for p in prev_files if p not in next_files)
+          modified = sum(
+              1 for p, v in next_files.items()
+              if p in prev_files and (
+                  prev_files[p].get("sha256") != v["sha256"]
+                  or prev_files[p].get("side") != v["side"]
+                  or prev_files[p].get("policy") != v["policy"]
+                  or prev_files[p].get("url", "") != v.get("url", "")
+              )
+          )
+
+          changed = (prev is None) or (added + modified + removed > 0)
+
+          def bump_patch(v):
+              parts = v.strip().split(".")
+              try:
+                  parts[-1] = str(int(parts[-1]) + 1)
+                  return ".".join(parts)
+              except ValueError:
+                  return v + ".1"
+
+          if os.path.isfile(VERSION_TXT):
+              with open(VERSION_TXT, "r", encoding="utf-8") as f:
+                  ver = f.read().strip()
+          elif prev is None:
+              ver = rules.get("initialVersion", "1.0.0")
+          elif changed:
+              ver = bump_patch(prev.get("packVersion", "1.0.0"))
+          else:
+              ver = prev.get("packVersion", "1.0.0")
+
+          manifest = {
+              "schemaVersion": 1,
+              "packId": rules.get("packId", prev.get("packId", "my-modpack") if prev else "my-modpack"),
+              "packName": rules.get("packName", prev.get("packName", "&6&lMy Modpack") if prev else "&6&lMy Modpack"),
+              "packVersion": ver,
+              "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "baseUrl": rules.get("baseUrl", ""),
+              "changelog": f"+{added} / ~{modified} / -{removed}",
+              "managedDirs": managed_dirs,
+              "strictDirs": strict_dirs,
+              "files": scanned,
+          }
+
+          with open(MANIFEST_FILE, "w", encoding="utf-8") as f:
+              json.dump(manifest, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+
+          print(f"Generated manifest.json v{ver}: +{added} ~{modified} -{removed} (total {len(scanned)} files)")
+          EOF
+
+      - name: Commit updated manifest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          if git diff --cached --quiet; then
+            echo "No manifest changes to commit."
+          else
+            git commit -m "chore: update manifest.json [skip ci]"
+            git push
+          fi

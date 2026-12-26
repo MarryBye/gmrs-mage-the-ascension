@@ -1,0 +1,49 @@
+{
+  "packId": "gmrs-mage-the-ascension",
+  "packName": "&5&lGMRS: Mage the Ascension",
+  "initialVersion": "1.0.0",
+  "baseUrl": "",
+  "managedDirs": [
+    "mods",
+    "config",
+    "resourcepacks",
+    "shaderpacks"
+  ],
+  "strictDirs": [
+    "mods"
+  ],
+  "clientOnlyPatterns": [
+    "resourcepacks/**",
+    "shaderpacks/**",
+    "mods/*OptiFine*",
+    "mods/*JourneyMap*",
+    "mods/*Xaero*",
+    "mods/*angelica*",
+    "mods/*SoundFilters*",
+    "mods/*torohealth*"
+  ],
+  "serverOnlyPatterns": [],
+  "createOnlyPatterns": [
+    "config/journeymap/**",
+    "config/xaero*.txt"
+  ],
+  "ignorePatterns": [
+    "**/.gitkeep",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/*.pw.toml",
+    "config/autoupdater.cfg",
+    "mods/RetroMCRenewed-*.jar"
+  ],
+  "urlOverrides": {},
+  "externalFiles": [
+    {
+      "path": "mods/RetroMCRenewed-1.4.1-1.7.10-GMRS.jar",
+      "url": "https://github.com/MarryBye/RetroMCRenewed-1.7.10-GMRS/releases/download/1.4.1/RetroMCRenewed-1.4.1-1.7.10-GMRS.jar",
+      "sha256": "8b7ccb7aedee03f5f024fc0b5e99404ce85549f5d4fc433c2d35aca1908f3465",
+      "size": 243240939,
+      "side": "both",
+      "policy": "overwrite"
+    }
+  ]
+}
