@@ -3,36 +3,45 @@ name: Auto-generate Modpack manifest.json
 on:
   push:
     branches: [ main ]
-    paths:
-      - 'mods/**'
-      - 'config/**'
-      - 'resourcepacks/**'
-      - 'shaderpacks/**'
-      - 'scripts/**'
-      - 'pack-rules.json'
-      - 'version.txt'
   workflow_dispatch:
+    inputs:
+      version:
+        description: "Ручная версия сборки (оставь пустым для авто-поднятия)"
+        required: false
+        default: ""
+      changelog:
+        description: "Описание изменений (покажется в тултипе у игроков)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
 
 jobs:
   update-manifest:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout pack repository
         uses: actions/checkout@v4
 
-      - name: Generate manifest.json with SHA-256 hashes & version bump
+      - name: Generate manifest.json (local files + GitHub Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_VERSION: ${{ github.event.inputs.version }}
+          INPUT_CHANGELOG: ${{ github.event.inputs.changelog }}
         run: |
           python3 - << 'EOF'
-          import fnmatch, hashlib, json, os, re
+          import hashlib, json, os, re, urllib.request
           from datetime import datetime, timezone
 
           ROOT = os.getcwd()
           RULES_FILE = os.path.join(ROOT, "pack-rules.json")
           MANIFEST_FILE = os.path.join(ROOT, "manifest.json")
           VERSION_TXT = os.path.join(ROOT, "version.txt")
+          GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
+          INPUT_VERSION = os.environ.get("INPUT_VERSION", "").strip()
+          INPUT_CHANGELOG = os.environ.get("INPUT_CHANGELOG", "").strip()
 
           rules = {}
           if os.path.isfile(RULES_FILE):
@@ -53,7 +62,6 @@ jobs:
           url_overrides = rules.get("urlOverrides", {})
 
           def match_glob(path, pattern):
-              # Convert glob with ** to regex
               regex = "^"
               i = 0
               while i < len(pattern):
@@ -88,6 +96,27 @@ jobs:
                       h.update(chunk)
               return h.hexdigest()
 
+          def gh_api_json(url):
+              req = urllib.request.Request(url)
+              req.add_header("Accept", "application/vnd.github+json")
+              req.add_header("User-Agent", "AutoUpdater-Manifest-Action")
+              if GH_TOKEN:
+                  req.add_header("Authorization", f"Bearer {GH_TOKEN}")
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          def sha256_remote_url(url):
+              req = urllib.request.Request(url)
+              req.add_header("User-Agent", "AutoUpdater-Manifest-Action")
+              h = hashlib.sha256()
+              with urllib.request.urlopen(req, timeout=180) as resp:
+                  while True:
+                      chunk = resp.read(65536)
+                      if not chunk:
+                          break
+                      h.update(chunk)
+              return h.hexdigest()
+
           scanned = []
           for d in managed_dirs:
               full_dir = os.path.join(ROOT, d)
@@ -117,6 +146,58 @@ jobs:
                           entry["url"] = url_overrides[rel_path]
                       scanned.append(entry)
 
+          # Resolve dynamic GitHub Releases (e.g. latest release of large mods)
+          for gh_rel in rules.get("githubReleases", []):
+              repo = gh_rel.get("repo", "").strip()
+              if not repo:
+                  continue
+              tag = gh_rel.get("tag", "latest").strip()
+              api_url = (
+                  f"https://api.github.com/repos/{repo}/releases/latest"
+                  if tag.lower() == "latest"
+                  else f"https://api.github.com/repos/{repo}/releases/tags/{tag}"
+              )
+              rel_data = gh_api_json(api_url)
+              asset_pattern = gh_rel.get("assetPattern", "*.jar")
+              exclude_patterns = gh_rel.get("excludePatterns", [])
+              dest_dir = gh_rel.get("destDir", "mods").strip("/\\")
+              side = gh_rel.get("side", "both")
+              policy = gh_rel.get("policy", "overwrite")
+
+              matched_asset = None
+              for asset in rel_data.get("assets", []):
+                  name = asset.get("name", "")
+                  if match_glob(name, asset_pattern) and not match_any(name, exclude_patterns):
+                      matched_asset = asset
+                      break
+
+              if not matched_asset:
+                  raise RuntimeError(
+                      f"No asset matching '{asset_pattern}' (excluding {exclude_patterns}) found in {repo} release '{rel_data.get('tag_name')}'"
+                  )
+
+              asset_name = matched_asset["name"]
+              dl_url = matched_asset["browser_download_url"]
+              size = int(matched_asset.get("size", 0))
+              digest = matched_asset.get("digest") or ""
+              if digest.startswith("sha256:"):
+                  sha = digest.split(":", 1)[1].lower()
+              else:
+                  print(f"Computing SHA-256 by streaming {dl_url} ...")
+                  sha = sha256_remote_url(dl_url)
+
+              rel_path = f"{dest_dir}/{asset_name}" if dest_dir else asset_name
+              print(f"Resolved GitHub Release {repo}@{rel_data.get('tag_name')} -> {rel_path} ({size} bytes)")
+              scanned.append({
+                  "path": rel_path,
+                  "sha256": sha,
+                  "size": size,
+                  "side": side,
+                  "policy": policy,
+                  "url": dl_url,
+              })
+
+          # Static externalFiles (for arbitrary URLs)
           for ext in rules.get("externalFiles", []):
               if ext.get("path") and ext.get("url") and ext.get("sha256"):
                   scanned.append({
@@ -155,7 +236,9 @@ jobs:
               except ValueError:
                   return v + ".1"
 
-          if os.path.isfile(VERSION_TXT):
+          if INPUT_VERSION:
+              ver = INPUT_VERSION
+          elif os.path.isfile(VERSION_TXT):
               with open(VERSION_TXT, "r", encoding="utf-8") as f:
                   ver = f.read().strip()
           elif prev is None:
@@ -165,6 +248,8 @@ jobs:
           else:
               ver = prev.get("packVersion", "1.0.0")
 
+          changelog = INPUT_CHANGELOG if INPUT_CHANGELOG else f"+{added} / ~{modified} / -{removed}"
+
           manifest = {
               "schemaVersion": 1,
               "packId": rules.get("packId", prev.get("packId", "my-modpack") if prev else "my-modpack"),
@@ -172,7 +257,7 @@ jobs:
               "packVersion": ver,
               "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
               "baseUrl": rules.get("baseUrl", ""),
-              "changelog": f"+{added} / ~{modified} / -{removed}",
+              "changelog": changelog,
               "managedDirs": managed_dirs,
               "strictDirs": strict_dirs,
               "files": scanned,

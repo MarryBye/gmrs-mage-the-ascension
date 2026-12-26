@@ -36,14 +36,21 @@
     "mods/RetroMCRenewed-*.jar"
   ],
   "urlOverrides": {},
-  "externalFiles": [
+  "githubReleases": [
     {
-      "path": "mods/RetroMCRenewed-1.4.1-1.7.10-GMRS.jar",
-      "url": "https://github.com/MarryBye/RetroMCRenewed-1.7.10-GMRS/releases/download/1.4.1/RetroMCRenewed-1.4.1-1.7.10-GMRS.jar",
-      "sha256": "8b7ccb7aedee03f5f024fc0b5e99404ce85549f5d4fc433c2d35aca1908f3465",
-      "size": 243240939,
+      "repo": "MarryBye/RetroMCRenewed-1.7.10-GMRS",
+      "tag": "latest",
+      "assetPattern": "RetroMCRenewed-*-1.7.10-GMRS.jar",
+      "excludePatterns": [
+        "*-dev.jar",
+        "*-api.jar",
+        "*-source.jar",
+        "*-migrator.jar"
+      ],
+      "destDir": "mods",
       "side": "both",
       "policy": "overwrite"
     }
-  ]
+  ],
+  "externalFiles": []
 }
