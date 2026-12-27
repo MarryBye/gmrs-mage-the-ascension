@@ -2378,16 +2378,16 @@ retromcrenewed:shulker_box:14, Green Shulker Box
 retromcrenewed:shulker_box:15, Red Shulker Box
 retromcrenewed:shulker_box:16, Black Shulker Box
 retromcrenewed:shulker_box:17, Shulker Box (Copper)
-retromcrenewed:shulker_box:34, Shulker Box (Gold)
-retromcrenewed:shulker_box:51, Shulker Box (Iron)
+retromcrenewed:shulker_box:34, Shulker Box (Iron)
+retromcrenewed:shulker_box:51, Shulker Box (Gold)
 retromcrenewed:shulker_box:68, Shulker Box (Diamond)
 retromcrenewed:shulker_box:85, Shulker Box (Netherite)
 retromcrenewed:powder_snow, Powder Snow
 retromcrenewed:deepslate:0, Deepslate
 retromcrenewed:deepslate:1, Infested Deepslate
 retromcrenewed:deepslate:2, Calcite Pillar
-retromcrenewed:metal_chest:1, Gold Chest
-retromcrenewed:metal_chest:2, Iron Chest
+retromcrenewed:metal_chest:1, Iron Chest
+retromcrenewed:metal_chest:2, Gold Chest
 retromcrenewed:metal_chest:3, Diamond Chest
 retromcrenewed:metal_chest:4, Netherite Chest
 neorism:blood_fluid, Blood
@@ -6008,6 +6008,12 @@ retromcrenewed:music_disc_lava_chicken, Music Disc
 retromcrenewed:music_disc_bounce, Music Disc
 retromcrenewed:music_disc_flurry, Music Disc
 retromcrenewed:armor_stand, Armor Stand
+retromcrenewed:repair_kit:0, Wooden Repair Kit
+retromcrenewed:repair_kit:1, Stone Repair Kit
+retromcrenewed:repair_kit:2, Iron Repair Kit
+retromcrenewed:repair_kit:3, Golden Repair Kit
+retromcrenewed:repair_kit:4, Diamond Repair Kit
+retromcrenewed:repair_kit:5, Netherite Repair Kit
 retromcrenewed:iron_nugget, Iron Nugget
 retromcrenewed:copper_ingot, Copper Ingot
 retromcrenewed:copper_nugget, Copper Nugget
@@ -6195,7 +6201,17 @@ retromcrenewed:bundle:13, Brown Bundle
 retromcrenewed:bundle:14, Green Bundle
 retromcrenewed:bundle:15, Red Bundle
 retromcrenewed:bundle:16, Black Bundle
-retromcrenewed:satchel, Satchel
+retromcrenewed:satchel:0, Satchel
+retromcrenewed:satchel:1, Copper Satchel
+retromcrenewed:satchel:2, Iron Satchel
+retromcrenewed:satchel:3, Gold Satchel
+retromcrenewed:satchel:4, Diamond Satchel
+retromcrenewed:satchel:5, Netherite Satchel
+retromcrenewed:satchel_smithing_template:0, Smithing Template
+retromcrenewed:satchel_smithing_template:1, Smithing Template
+retromcrenewed:satchel_smithing_template:2, Smithing Template
+retromcrenewed:satchel_smithing_template:3, Smithing Template
+retromcrenewed:satchel_smithing_template:4, Smithing Template
 retromcrenewed:end_crystal, End Crystal
 retromcrenewed:chorus_fruit, Chorus Fruit
 retromcrenewed:popped_chorus_fruit, Popped Chorus Fruit
@@ -6464,7 +6480,22 @@ neorism:vampire_cloak:12, Light Blue Vampire Cloak
 neorism:vampire_cloak:13, Magenta Vampire Cloak
 neorism:vampire_cloak:14, Orange Vampire Cloak
 neorism:vampire_cloak:15, White Vampire Cloak
-neorism:umbrella, Umbrella
+neorism:umbrella:0, Umbrella
+neorism:umbrella:1, Red Umbrella
+neorism:umbrella:2, Green Umbrella
+neorism:umbrella:3, Brown Umbrella
+neorism:umbrella:4, Blue Umbrella
+neorism:umbrella:5, Purple Umbrella
+neorism:umbrella:6, Cyan Umbrella
+neorism:umbrella:7, Light Gray Umbrella
+neorism:umbrella:8, Gray Umbrella
+neorism:umbrella:9, Pink Umbrella
+neorism:umbrella:10, Lime Umbrella
+neorism:umbrella:11, Yellow Umbrella
+neorism:umbrella:12, Light Blue Umbrella
+neorism:umbrella:13, Magenta Umbrella
+neorism:umbrella:14, Orange Umbrella
+neorism:umbrella:15, White Umbrella
 neorism:vampire_amulet, Amulet
 neorism:vampire_ring, Ring
 neorism:vampire_obi_belt, Obi Belt

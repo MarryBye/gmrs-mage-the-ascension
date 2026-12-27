@@ -8,7 +8,7 @@ loadChunks:true
 updateChunks:true
 terrainSlopes:2
 terrainDepth:true
-footsteps:false
+footsteps:true
 flowers:true
 compression:false
 coordinates:true

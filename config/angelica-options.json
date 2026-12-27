@@ -6,13 +6,12 @@
     "grass_quality": "DEFAULT",
     "use_celeritas_smooth_lighting": true,
     "chunk_fade_in_duration": 750,
-    "texture_filter_mode": "RGSS",
+    "texture_filter_mode": "RGSS_ANISOTROPIC",
     "texel_sampling": "LINEAR",
     "mipmap_generation": "MODERN_VANILLA",
     "gui_block_supersampling": 1
   },
   "advanced": {
-    "vsync_mode": "OFF",
     "use_vertex_array_objects": true,
     "multi_draw_mode": "AUTO",
     "use_particle_culling": true,

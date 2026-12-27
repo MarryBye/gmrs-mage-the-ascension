@@ -9,9 +9,6 @@ icon.png
 autoupdater-state.json
 config/autoupdater.cfg
 
-# Files > 100 MB (served from GitHub Releases via pack-rules.json externalFiles)
-mods/RetroMCRenewed-*.jar
-
 # Runtime directories
 logs/
 saves/

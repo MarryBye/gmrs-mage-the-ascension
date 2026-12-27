@@ -33,20 +33,24 @@
     "**/Thumbs.db",
     "**/*.pw.toml",
     "config/autoupdater.cfg",
-    "mods/RetroMCRenewed-*.jar"
+    "mods/AutoUpdater-*.jar"
   ],
   "urlOverrides": {},
   "githubReleases": [
     {
-      "repo": "MarryBye/RetroMCRenewed-1.7.10-GMRS",
+      "repo": "MarryBye/AutoUpdater-1.7.10-GMRS",
       "tag": "latest",
-      "assetPattern": "RetroMCRenewed-*-1.7.10-GMRS.jar",
-      "excludePatterns": [
-        "*-dev.jar",
-        "*-api.jar",
-        "*-source.jar",
-        "*-migrator.jar"
-      ],
+      "assetPattern": "AutoUpdater-*-1.7.10-GMRS.jar",
+      "destDir": "mods",
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "repo": "",
+      "tag": "big-mods",
+      "assetPattern": "*.jar",
+      "allAssets": true,
+      "optional": true,
       "destDir": "mods",
       "side": "both",
       "policy": "overwrite"
