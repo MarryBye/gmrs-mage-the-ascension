@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "packId": "gmrs-mage-the-ascension",
   "packName": "&5&lGMRS: Mage the Ascension",
-  "packVersion": "1.0.4",
-  "generatedAt": "2026-12-27T18:58:01Z",
-  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/6643013c735d2e87c911f43c82edee889ff5cd3c/",
-  "changelog": "+6 / ~49 / -39",
+  "packVersion": "1.0.5",
+  "generatedAt": "2026-12-27T20:28:04Z",
+  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/c57bf940a4b72deb3b90339234856945c88df1f4/",
+  "changelog": "+11 / ~19 / -0",
   "managedDirs": [
     "mods",
     "config",
@@ -37,11 +37,6 @@
     "config/Salutation.cfg",
     "config/SpecialAI.cfg",
     "config/SpecialMobs.cfg",
-    "config/ThaumcraftMobAspects/HardcoreEnderExpansion.cfg",
-    "config/ThaumcraftMobAspects/SpecialMobs.cfg",
-    "config/ThaumcraftMobAspects/adventurebackpack.cfg",
-    "config/ThaumcraftMobAspects/aetherlegacy.cfg",
-    "config/ThaumcraftMobAspects/netherlicious.cfg",
     "config/UniqueNames.txt",
     "config/UpdateCheckLib.cfg",
     "config/backhand.cfg",
@@ -766,21 +761,21 @@
     },
     {
       "path": "config/IguanaTinkerTweaks/Modules.cfg",
-      "sha256": "7addf7d2db369b5457963902441d44d630b8aec22696808ff00f31cd46ed31b7",
-      "size": 1008,
+      "sha256": "ccdc8b5253420ab7e2927c029849e0a1172c06b6e4b3b4b0cbe9d9bff4bea552",
+      "size": 1009,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/IguanaTinkerTweaks/main.cfg",
-      "sha256": "7e11ea4cfa01e2b6d89776f97081a97f35d1341ac81eea3829b231d17effe7ef",
-      "size": 15590,
+      "sha256": "914173f72e6858b70a8d222b462ec41d57f23951b7f0439427a85450e3f89fa7",
+      "size": 15592,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/IguanaTinkerTweaks/restrictions.cfg",
-      "sha256": "54259c959a685e7895a313a6b7361238f285c2ea7a51be5e40ea14f691dfac25",
+      "sha256": "48c90381e4b05bb291e91200ee6e51e4ea42f1e35f2919fc33cc4e883857c596",
       "size": 5326,
       "side": "both",
       "policy": "overwrite"
@@ -856,8 +851,15 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/BiomesOPlenty.cfg",
+      "sha256": "465d943d5b7b9cdf7c26b2b9fa9507bf6edc958776a4fe72ee04660f5c5c4822",
+      "size": 2698,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/Botania.cfg",
-      "sha256": "638f24b05efb602d09898a8efeb64ad2391f8a7b036a92e7ec2336294ae71902",
+      "sha256": "b5283ea025415f7b8195db9220def229af512bf23d22aa2951801ae024af29c9",
       "size": 4837,
       "side": "both",
       "policy": "overwrite"
@@ -870,6 +872,13 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/HardcoreEnderExpansion.cfg",
+      "sha256": "3c071d5056a07a0c1ace83111bd33d64e99fa263d97dc30cd5903886b47ba929",
+      "size": 13030,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/IC2.cfg",
       "sha256": "e8f9120385b8b83a22af891a25098eae0c991b6e76c1172979f7f4ce4a70ec02",
       "size": 2171,
@@ -878,7 +887,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/OpenBlocks.cfg",
-      "sha256": "e1a2043afe6e1ddc5631c3da93841aa641920afe498939dd7402587a4e0407ba",
+      "sha256": "3c3b87b9f41f64c2960f5761bfe18e9c10c313480ffed246e09e4e830559ac98",
       "size": 2498,
       "side": "both",
       "policy": "overwrite"
@@ -891,8 +900,15 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/SpecialMobs.cfg",
+      "sha256": "444b77774cdc3b7d85370550e5159ed3fe06643d9a48194613d8a21dadc529d0",
+      "size": 34637,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/TConstruct.cfg",
-      "sha256": "bfe2b74846b0880e6fea86a9478fe1250eedd0586ff0919d0df6a8dd286befa7",
+      "sha256": "3a684d141c2ed48d1ad179837f0782150a815b85aafd24c8fdff3344c251209a",
       "size": 3234,
       "side": "both",
       "policy": "overwrite"
@@ -906,7 +922,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/Thaumcraft.cfg",
-      "sha256": "0654212d8a0391f30af87601281db6bafaa9886b5aa91a2f9ed7394c7b8b145e",
+      "sha256": "892da282aa362db2e70bad7300c93b3d4b0f7ac3aaba6910e6ee7037b77c55a1",
       "size": 12500,
       "side": "both",
       "policy": "overwrite"
@@ -920,7 +936,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/ThaumicHorizons.cfg",
-      "sha256": "ebff6960073f7aef555d888ccbfce151895f148084c34bfaaf48b49b7fdcbec8",
+      "sha256": "1ea858afa8976cda3e85e704a3c6e98d3efeba5a98df1a0f12f6deca702d4356",
       "size": 7900,
       "side": "both",
       "policy": "overwrite"
@@ -940,9 +956,44 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/VillageNames.cfg",
+      "sha256": "730eb30761f5bb5562fdd7c251b08d03cbc369e5de9d8ce68fd04a9c6c880881",
+      "size": 251,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/ThaumcraftMobAspects/adventurebackpack.cfg",
+      "sha256": "5167ccae5671ae4541c419de6d91fd3bbb758f9a884deee6a264cbe1f2a1a0e6",
+      "size": 522,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/ThaumcraftMobAspects/aetherlegacy.cfg",
+      "sha256": "69d738ecc5ae2e33d69e32a5c3264fb2b03e916683543aced40bc8a0180e01c6",
+      "size": 8059,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/appliedenergistics2.cfg",
       "sha256": "e4201e735cebfec19edd34cd0ef51c3ec2e996cbd84f168da9a4ae9b190b38c9",
       "size": 1069,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/ThaumcraftMobAspects/aquaacrobatics.cfg",
+      "sha256": "55cc984868fa4b5ab3671da196ab3a8e805da44d8cc5a968e15d99865c6fb0ae",
+      "size": 1012,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/ThaumcraftMobAspects/chisel.cfg",
+      "sha256": "dd9dc310749e771da6b1ac86cc62ebff11f94b402ea51ccfbabfe831d6fe93e0",
+      "size": 984,
       "side": "both",
       "policy": "overwrite"
     },
@@ -961,6 +1012,13 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/etfuturum.cfg",
+      "sha256": "4366f4445f0ddf549916d0f6cc8e8934b8e2ef3316ea896cc9acf865aaea18ce",
+      "size": 5481,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/fortuneores.cfg",
       "sha256": "55ffd0241fae55c13bd1dd9248ddd5f77473038612bfb053848588c9fa49e8fa",
       "size": 29618,
@@ -968,8 +1026,15 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/ThaumcraftMobAspects/ironchestminecarts.cfg",
+      "sha256": "b575a62569c4d4dfed2176e586c184ecaa64c785ac73742f3bb84cdadc4a02ef",
+      "size": 2153,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/ThaumcraftMobAspects/makeo.cfg",
-      "sha256": "f5d8a631b50d4c585d930e98a8f32bbe0888823c5e46b1cc6db0e5f275965631",
+      "sha256": "d46aa6d7b7e9c4484654523fb75545a72d2c334e16a34cdbfc86a768c1f9f03e",
       "size": 975,
       "side": "both",
       "policy": "overwrite"
@@ -983,15 +1048,22 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/neorism.cfg",
-      "sha256": "07c5522270b17a2d6c8d91985f59425a2e963152c9bfab39f816ce20c2693df1",
-      "size": 5735,
+      "sha256": "9e95c9d55dd348b9d9fb779b605c4263950dae7688d862d1794e4650a6e4d281",
+      "size": 18658,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/ThaumcraftMobAspects/net.cfg",
-      "sha256": "03f877cbf6445e22bfe9c39a727f91ebd4bef29d2083cd9907c6789d96ae4c75",
-      "size": 2386,
+      "sha256": "7e7cb399400cea7134a1f7bb1e7a9ba97505d3bbe092d301bf43d7a8daa85af5",
+      "size": 3591,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/ThaumcraftMobAspects/netherlicious.cfg",
+      "sha256": "92310e7cd759a5c1b02d21e9432303ff57d9856431c16d0a5d9bd14f05147f12",
+      "size": 5544,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1053,15 +1125,15 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/vanilla.cfg",
-      "sha256": "b4f579ff8243ceb6a349967594d201a1872696329e963469559ecae1d8f1bfd4",
-      "size": 6815,
+      "sha256": "8548458f1a192acfb27768a06c85bf448c8d35f4f9be5b6b840f0e3d7d3b61f7",
+      "size": 6818,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/ThaumcraftMobAspects/vanillaitem.cfg",
-      "sha256": "ce36890743a906e24fd61f509e845fccfd288ca5a84ba221b4946725b9a1e0d5",
-      "size": 4077,
+      "sha256": "bf1ea226e59329e7aa3d8aba444851a8409373b7ddb3f13bd3fabb9ba4da0446",
+      "size": 3837,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1081,7 +1153,7 @@
     },
     {
       "path": "config/ThaumicExploration.cfg",
-      "sha256": "54a1df26ca2584c4195aa0819b8fe79005d48705dad934ef25e8ee1a1fb0c1fb",
+      "sha256": "58deaa386649768316ca6985c9146f75dc8d3073ac5722ffced6f73f6b70c225",
       "size": 1755,
       "side": "both",
       "policy": "overwrite"
@@ -1102,8 +1174,8 @@
     },
     {
       "path": "config/TinkersConstruct.cfg",
-      "sha256": "db6417a423e84163dd56b9e1c0d0d2c3d351c59b8386b2e1c7c7298eab1e8e05",
-      "size": 9536,
+      "sha256": "50efd530ec25801fc6aaf40a95feb4e17fa8f71af5b180d749702b81687b21fe",
+      "size": 9546,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1130,8 +1202,8 @@
     },
     {
       "path": "config/Waila.cfg",
-      "sha256": "be478da38280179d4e3c1fca89a53f9b3d55249da1a72f18449623305823c864",
-      "size": 4212,
+      "sha256": "c80970f48b9af6af6d5fc2c1475cdfae4aeda2777fd7350937dc394593ff40f2",
+      "size": 4116,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1893,8 +1965,8 @@
     },
     {
       "path": "config/tc4tweak.cfg",
-      "sha256": "d3e96225c438eb00376d42e25342a16371c46ed384c30e41bb03d1ea3623ce6f",
-      "size": 11955,
+      "sha256": "e3f6b5d201b046c8681e0b3c5d5e43b5390b40b8407756ce31a3ea40c46ebcb1",
+      "size": 11954,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1907,8 +1979,8 @@
     },
     {
       "path": "config/thaumicyule.cfg",
-      "sha256": "4307a547a04a53af768098d01c010618e97dbdc4cabd5cfeaad5e45ae0a5cb75",
-      "size": 2661,
+      "sha256": "33f54544f9a2a429afd84be28a118694d946ac28662533811fbe650d97e35fc9",
+      "size": 2655,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1928,8 +2000,8 @@
     },
     {
       "path": "config/waystones.cfg",
-      "sha256": "78f53d871a31217964355d3e5fc5c5ad228d5738a50690cdfa2296b07c3bb903",
-      "size": 11017,
+      "sha256": "b3a24b5ae05799eecf281351663852acb44300f1f947441dc3598dcc2443a6c1",
+      "size": 11009,
       "side": "both",
       "policy": "overwrite"
     },
