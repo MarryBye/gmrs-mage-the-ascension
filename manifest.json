@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "packId": "gmrs-mage-the-ascension",
   "packName": "&5&lGMRS: Mage the Ascension",
-  "packVersion": "1.0.3",
-  "generatedAt": "2026-12-26T22:40:13Z",
-  "baseUrl": "",
-  "changelog": "+1 / ~0 / -7",
+  "packVersion": "1.0.4",
+  "generatedAt": "2026-12-27T18:58:01Z",
+  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/6643013c735d2e87c911f43c82edee889ff5cd3c/",
+  "changelog": "+6 / ~49 / -39",
   "managedDirs": [
     "mods",
     "config",
@@ -15,21 +15,48 @@
   "strictDirs": [
     "mods"
   ],
+  "deletedFiles": [
+    "config/ASJCore/core.cfg",
+    "config/ASJCore/mod.cfg",
+    "config/Baubles.cfg",
+    "config/HardcoreEnderExpansion.cfg",
+    "config/HardcoreEnderExpansion.clientsave.cfg",
+    "config/IDConflictsViewer.cfg",
+    "config/NEI/collapsibleitems.cfg",
+    "config/NEI/defaultbookmarkcontainers.cfg",
+    "config/NEI/enableautofocus.cfg",
+    "config/NEI/guicraftablesblacklist.cfg",
+    "config/NEI/guidfilters.cfg",
+    "config/NEI/handlerordering.csv",
+    "config/NEI/handlers.patch",
+    "config/NEI/heighthackhandlers.cfg",
+    "config/NEI/hiddenhandlers.cfg",
+    "config/NEI/hiddenitems.cfg",
+    "config/NEI/informationpages.cfg",
+    "config/NEI/serialhandlers.cfg",
+    "config/Salutation.cfg",
+    "config/SpecialAI.cfg",
+    "config/SpecialMobs.cfg",
+    "config/ThaumcraftMobAspects/HardcoreEnderExpansion.cfg",
+    "config/ThaumcraftMobAspects/SpecialMobs.cfg",
+    "config/ThaumcraftMobAspects/adventurebackpack.cfg",
+    "config/ThaumcraftMobAspects/aetherlegacy.cfg",
+    "config/ThaumcraftMobAspects/netherlicious.cfg",
+    "config/UniqueNames.txt",
+    "config/UpdateCheckLib.cfg",
+    "config/backhand.cfg",
+    "config/bspkrsCore.cfg",
+    "config/commoncapabilities/commoncapabilities-client.cfg",
+    "config/commoncapabilities/commoncapabilities-common.cfg",
+    "config/commoncapabilities/commoncapabilities-server.cfg",
+    "config/dsurround/dsurround.cfg",
+    "config/lwjgl3ify-relauncher.json",
+    "config/sloppydeploader.cfg",
+    "mods/AutoUpdater-1.0.0-1.7.10-GMRS.jar",
+    "mods/Neorism-0.17.0-1.7.10-GMRS.jar",
+    "mods/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar"
+  ],
   "files": [
-    {
-      "path": "config/ASJCore/core.cfg",
-      "sha256": "b019dbb9ac1111137b291ea69d933da2c62e7f53606a32983cb3128292ccd16a",
-      "size": 2691,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/ASJCore/mod.cfg",
-      "sha256": "3983f452b4c4c94895412b3e6e8347a9d7391c8bf51490c6164ba9a3ca34c068",
-      "size": 6128,
-      "side": "both",
-      "policy": "overwrite"
-    },
     {
       "path": "config/AppleCore.cfg",
       "sha256": "ab01b44910c2ac5511888d69c56c355b095d49573348bf8df024c204619d5d7a",
@@ -39,14 +66,14 @@
     },
     {
       "path": "config/AppliedEnergistics2/AppliedEnergistics2.cfg",
-      "sha256": "29f814d17b1add31305a849450e7ce798357703a06274002793b3238f1b5f16f",
+      "sha256": "fbe5d99ca7d3569ddcf667ae409e7cc4925ec2e4727c9a89597b13a82cb1ecfa",
       "size": 14591,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/AppliedEnergistics2/CustomRecipes.cfg",
-      "sha256": "4be85660bfd798e49af9e8741028fad3cbd545331449232fb24a57be0d255386",
+      "sha256": "d0817a47db32790cce280a41b1caf8ef25e5490b99711dc7f99340cebbafff5f",
       "size": 921,
       "side": "both",
       "policy": "overwrite"
@@ -683,15 +710,8 @@
     },
     {
       "path": "config/AppliedEnergistics2/recipes/items.csv",
-      "sha256": "20183a861b8cfa775dcb3ccc29c6f83827a36510e5b1caecc78f8551d3e795bc",
-      "size": 421161,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/Baubles.cfg",
-      "sha256": "ff7203e6d095683ddd8032c6ddc820ab682d3367f2a5e4d173b891aeaaa44020",
-      "size": 2454,
+      "sha256": "643fec6ed8dcb6dcecca92095dd2e45c41394d65033e92baa8737ea44e8c308a",
+      "size": 422502,
       "side": "both",
       "policy": "overwrite"
     },
@@ -704,8 +724,8 @@
     },
     {
       "path": "config/Botania.cfg",
-      "sha256": "7404ec022cb39463d4219a6ad8a41760f56707178313a8e0f63c7cc8cce7618c",
-      "size": 313874,
+      "sha256": "b717e7abab14c38b2f07806c7f5c1d815a2f05a97500c09d1f8d1bff57b53edd",
+      "size": 274099,
       "side": "both",
       "policy": "overwrite"
     },
@@ -738,142 +758,37 @@
       "policy": "overwrite"
     },
     {
-      "path": "config/HardcoreEnderExpansion.cfg",
-      "sha256": "bf77860d2e8fa89e875e57091a370d2f5c74a10245d2c96b1b8d09c1252b7274",
-      "size": 2583,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/HardcoreEnderExpansion.clientsave.cfg",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/IC2.ini",
-      "sha256": "5d5ba165b22f004cf2da3acd12afc260494f7ec2b287a9793c1fc56cc138c99f",
+      "sha256": "625f6fde8488766b3783b719327501739acca0ddb564970c9b71081095d36d37",
       "size": 6216,
       "side": "both",
       "policy": "overwrite"
     },
     {
-      "path": "config/IDConflictsViewer.cfg",
-      "sha256": "3b188cd846498b1cef0a4674bffdcc30d63c742df25ffc84cf16cfe8d01b5688",
-      "size": 1047,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/IguanaTinkerTweaks/Modules.cfg",
-      "sha256": "ccdc8b5253420ab7e2927c029849e0a1172c06b6e4b3b4b0cbe9d9bff4bea552",
-      "size": 1009,
+      "sha256": "7addf7d2db369b5457963902441d44d630b8aec22696808ff00f31cd46ed31b7",
+      "size": 1008,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/IguanaTinkerTweaks/main.cfg",
-      "sha256": "914173f72e6858b70a8d222b462ec41d57f23951b7f0439427a85450e3f89fa7",
-      "size": 15592,
+      "sha256": "7e11ea4cfa01e2b6d89776f97081a97f35d1341ac81eea3829b231d17effe7ef",
+      "size": 15590,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/IguanaTinkerTweaks/restrictions.cfg",
-      "sha256": "97624946347d94008a699881956260548566fe3669a423ac015f4159e578fc65",
+      "sha256": "54259c959a685e7895a313a6b7361238f285c2ea7a51be5e40ea14f691dfac25",
       "size": 5326,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/NEI/client.cfg",
-      "sha256": "866a5194d35190592d9da0d643a15abbd922bee59b88122c435a6067863c7144",
-      "size": 6747,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/collapsibleitems.cfg",
-      "sha256": "a6503b9b700b62432b58243a8d6452e716e31cdbeff4f8f3fc456c70aa3288b1",
-      "size": 992,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/defaultbookmarkcontainers.cfg",
-      "sha256": "2adf8343d01f4e7831382b71fdc33cf0fc655de95244348e3323c3034650996f",
-      "size": 469,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/enableautofocus.cfg",
-      "sha256": "0e23694895239e786f0f839dd4083c3c34cad26ffd9bb15588c2203cd4c751da",
-      "size": 351,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/guicraftablesblacklist.cfg",
-      "sha256": "b47329de296ff6dcf3c537897f2f55bf0de3ec8689472cebacd09d0512b9b22b",
-      "size": 596,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/guidfilters.cfg",
-      "sha256": "c7b6cf1604a5fee8b969c119b675ac9a8f5964f7d92f86fdb7388233c70de430",
-      "size": 2094,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/handlerordering.csv",
-      "sha256": "72a2a1833255bf840831f58b6cdaa3f06417ec85faecd5e259d3feb301db83b5",
-      "size": 2750,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/handlers.patch",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "size": 0,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/heighthackhandlers.cfg",
-      "sha256": "2560cd0bd26aced21edf8cd2612609aefcbdc53e1a09157c326ce5a67aef70ab",
-      "size": 749,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/hiddenhandlers.cfg",
-      "sha256": "057f9263c3620365798f589e124e590cd82e7bd585f0ee3efa6b51ab66eecdbb",
-      "size": 185,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/hiddenitems.cfg",
-      "sha256": "427c281d13a70b9f69bd512d8be5e16a6cdf1f6dcf783af000b0a8d862f372e1",
-      "size": 258,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/informationpages.cfg",
-      "sha256": "5c2af186f031743b8adb60cf0e7d5782b7a0a75a69858c8b7324f439c6cbb4fe",
-      "size": 1297,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/NEI/serialhandlers.cfg",
-      "sha256": "fdb82ae74e096148cde7eed130e9180914db698b3364be2fc760d329a2ad340b",
-      "size": 525,
+      "sha256": "c15aaaea99deacb36d9f96c3f427271409958f571c086c095862c276d45f9f18",
+      "size": 6517,
       "side": "both",
       "policy": "overwrite"
     },
@@ -913,30 +828,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "config/Salutation.cfg",
-      "sha256": "7b79ce44c9f1db50569a022a78cd82de8274fff2f8f9d12ffcb61d3be2259974",
-      "size": 86,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/SlimeKnights/Mantle.cfg",
       "sha256": "4ff227794a6e69caf060d4790ad4f4c3a86e9a6f18e3cd9379294af791d478ad",
       "size": 315,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/SpecialAI.cfg",
-      "sha256": "86891ba826c600d143ae353152797d144db0425f4987bd3130769d0ab8e48b25",
-      "size": 12768,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/SpecialMobs.cfg",
-      "sha256": "5aa3e9aa1bc35723d6c6610ae907cd1b664c249d50a3787774c686d694b89e87",
-      "size": 17765,
       "side": "both",
       "policy": "overwrite"
     },
@@ -963,7 +857,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/Botania.cfg",
-      "sha256": "b5283ea025415f7b8195db9220def229af512bf23d22aa2951801ae024af29c9",
+      "sha256": "638f24b05efb602d09898a8efeb64ad2391f8a7b036a92e7ec2336294ae71902",
       "size": 4837,
       "side": "both",
       "policy": "overwrite"
@@ -976,13 +870,6 @@
       "policy": "overwrite"
     },
     {
-      "path": "config/ThaumcraftMobAspects/HardcoreEnderExpansion.cfg",
-      "sha256": "3c071d5056a07a0c1ace83111bd33d64e99fa263d97dc30cd5903886b47ba929",
-      "size": 13030,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/ThaumcraftMobAspects/IC2.cfg",
       "sha256": "e8f9120385b8b83a22af891a25098eae0c991b6e76c1172979f7f4ce4a70ec02",
       "size": 2171,
@@ -991,7 +878,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/OpenBlocks.cfg",
-      "sha256": "3c3b87b9f41f64c2960f5761bfe18e9c10c313480ffed246e09e4e830559ac98",
+      "sha256": "e1a2043afe6e1ddc5631c3da93841aa641920afe498939dd7402587a4e0407ba",
       "size": 2498,
       "side": "both",
       "policy": "overwrite"
@@ -1004,15 +891,8 @@
       "policy": "overwrite"
     },
     {
-      "path": "config/ThaumcraftMobAspects/SpecialMobs.cfg",
-      "sha256": "444b77774cdc3b7d85370550e5159ed3fe06643d9a48194613d8a21dadc529d0",
-      "size": 34637,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/ThaumcraftMobAspects/TConstruct.cfg",
-      "sha256": "3a684d141c2ed48d1ad179837f0782150a815b85aafd24c8fdff3344c251209a",
+      "sha256": "bfe2b74846b0880e6fea86a9478fe1250eedd0586ff0919d0df6a8dd286befa7",
       "size": 3234,
       "side": "both",
       "policy": "overwrite"
@@ -1026,7 +906,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/Thaumcraft.cfg",
-      "sha256": "892da282aa362db2e70bad7300c93b3d4b0f7ac3aaba6910e6ee7037b77c55a1",
+      "sha256": "0654212d8a0391f30af87601281db6bafaa9886b5aa91a2f9ed7394c7b8b145e",
       "size": 12500,
       "side": "both",
       "policy": "overwrite"
@@ -1040,7 +920,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/ThaumicHorizons.cfg",
-      "sha256": "1ea858afa8976cda3e85e704a3c6e98d3efeba5a98df1a0f12f6deca702d4356",
+      "sha256": "ebff6960073f7aef555d888ccbfce151895f148084c34bfaaf48b49b7fdcbec8",
       "size": 7900,
       "side": "both",
       "policy": "overwrite"
@@ -1056,20 +936,6 @@
       "path": "config/ThaumcraftMobAspects/TwilightForest.cfg",
       "sha256": "2914d8c1898fe14a627bd567f2d67991179374a11a3675dd918fd2c9011d6880",
       "size": 23004,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/ThaumcraftMobAspects/adventurebackpack.cfg",
-      "sha256": "5167ccae5671ae4541c419de6d91fd3bbb758f9a884deee6a264cbe1f2a1a0e6",
-      "size": 522,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/ThaumcraftMobAspects/aetherlegacy.cfg",
-      "sha256": "69d738ecc5ae2e33d69e32a5c3264fb2b03e916683543aced40bc8a0180e01c6",
-      "size": 8059,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1103,7 +969,7 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/makeo.cfg",
-      "sha256": "d46aa6d7b7e9c4484654523fb75545a72d2c334e16a34cdbfc86a768c1f9f03e",
+      "sha256": "f5d8a631b50d4c585d930e98a8f32bbe0888823c5e46b1cc6db0e5f275965631",
       "size": 975,
       "side": "both",
       "policy": "overwrite"
@@ -1124,15 +990,8 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/net.cfg",
-      "sha256": "7e7cb399400cea7134a1f7bb1e7a9ba97505d3bbe092d301bf43d7a8daa85af5",
-      "size": 3591,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/ThaumcraftMobAspects/netherlicious.cfg",
-      "sha256": "92310e7cd759a5c1b02d21e9432303ff57d9856431c16d0a5d9bd14f05147f12",
-      "size": 5544,
+      "sha256": "03f877cbf6445e22bfe9c39a727f91ebd4bef29d2083cd9907c6789d96ae4c75",
+      "size": 2386,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1194,14 +1053,14 @@
     },
     {
       "path": "config/ThaumcraftMobAspects/vanilla.cfg",
-      "sha256": "643ec12d5a3c56b6169594e7beb539cbe24afd119d45466409880f94379deea1",
-      "size": 7054,
+      "sha256": "b4f579ff8243ceb6a349967594d201a1872696329e963469559ecae1d8f1bfd4",
+      "size": 6815,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/ThaumcraftMobAspects/vanillaitem.cfg",
-      "sha256": "cde6cbc89e3898463d2c53b52a1747530fb6cbcaddb62cd546dd01864faf4c94",
+      "sha256": "ce36890743a906e24fd61f509e845fccfd288ca5a84ba221b4946725b9a1e0d5",
       "size": 4077,
       "side": "both",
       "policy": "overwrite"
@@ -1222,7 +1081,7 @@
     },
     {
       "path": "config/ThaumicExploration.cfg",
-      "sha256": "58deaa386649768316ca6985c9146f75dc8d3073ac5722ffced6f73f6b70c225",
+      "sha256": "54a1df26ca2584c4195aa0819b8fe79005d48705dad934ef25e8ee1a1fb0c1fb",
       "size": 1755,
       "side": "both",
       "policy": "overwrite"
@@ -1243,8 +1102,8 @@
     },
     {
       "path": "config/TinkersConstruct.cfg",
-      "sha256": "50efd530ec25801fc6aaf40a95feb4e17fa8f71af5b180d749702b81687b21fe",
-      "size": 9546,
+      "sha256": "db6417a423e84163dd56b9e1c0d0d2c3d351c59b8386b2e1c7c7298eab1e8e05",
+      "size": 9536,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1257,29 +1116,15 @@
     },
     {
       "path": "config/TwilightForest.cfg",
-      "sha256": "5b955c2d1a7bb87f6443683e41decffb71bea50c8c9a85c062072d1359a87bdb",
-      "size": 3449,
+      "sha256": "a08c0541bdd11fd34d41ec49d1e601a7a330461c1fcfc7803d4e5abe6ff899df",
+      "size": 3430,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/UniDict.cfg",
-      "sha256": "58281319e7a0ebf59bb2bb24031a29f6fa0b8e6ad27fe73ad2c43eb2feccd61f",
-      "size": 4501,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/UniqueNames.txt",
-      "sha256": "1147beb7f45f3ddda8c6f584641e9f5d087f1cfd7f75b833051784d606e1d2e6",
-      "size": 96514,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/UpdateCheckLib.cfg",
-      "sha256": "0a8931c2ed31199cb3a3054fe124da18212b8594009bd575a860def487af1bd9",
-      "size": 941,
+      "sha256": "66f1a02eb2c09274626f12435a55e2079bace3dd1e7881e4752e6d1931ce1cc2",
+      "size": 4478,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1313,22 +1158,22 @@
     },
     {
       "path": "config/angelica-modules.cfg",
-      "sha256": "0e8676aca637cc10b484ec4eaae0b6cccbbe2cfa15353d2c99d093361a56d840",
-      "size": 23923,
+      "sha256": "99aff43e7d7a130d4758cce7f8d845743f2cf36ad57c396f3cee33d1e38fbbbd",
+      "size": 23368,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/angelica-options.json",
-      "sha256": "cac937bbcda51bd938ed8d92af3e6f7ae9a4786530b06adab60cdcb3adf05bca",
-      "size": 1587,
+      "sha256": "816217f0cd708e01456a4d694afe211893eecd6b6736744476a51d7e81f32925",
+      "size": 1574,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/angelica.cfg",
-      "sha256": "1d75559199a4c99123b0bd72082d13d30c4968afcdd6fbb91b2e300645af383d",
-      "size": 2589,
+      "sha256": "4f40dc1a7b920618a9794268299a707a4beff6e987b8e3eed358e85556665ff5",
+      "size": 2588,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1341,22 +1186,8 @@
     },
     {
       "path": "config/aspectrecipeindex.cfg",
-      "sha256": "ddcb5c3f3882a264db63bc3cbf92c2f72bc609ddf6b90c660814b3d545f945fd",
-      "size": 592,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/backhand.cfg",
-      "sha256": "e919741f50735c95a8d344da0a88346adf996f070fa05872bf739deaf52a24b3",
-      "size": 6415,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/bspkrsCore.cfg",
-      "sha256": "e025f34b2b8d22605d3a6a3a7b35417db134efb01817c81afd94712402925eda",
-      "size": 1362,
+      "sha256": "40337ce6001bf4d9275081bdcc5ccfaad9aa761c89d90224940c6998e72ed4e8",
+      "size": 595,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1369,8 +1200,8 @@
     },
     {
       "path": "config/bugtorch/mixins.cfg",
-      "sha256": "9a65f80c9693bee1ddb37ad9f90afdd58b3ad7e0da8d07ec6a9f5a1389de6f79",
-      "size": 10312,
+      "sha256": "80c1200bc266b74c004a727c367981a07b1926f17a639678872d6779f881f46f",
+      "size": 10311,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1396,37 +1227,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "config/commoncapabilities/commoncapabilities-client.cfg",
-      "sha256": "3b24ae8b5cededbe729d0a938727db46ea2a01fe2d5e42463f525dadde921023",
-      "size": 22,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/commoncapabilities/commoncapabilities-common.cfg",
-      "sha256": "cbb7a1674eaab30772dc3f5007cc80d3a22c0ee135a4ca71a069836a981256aa",
-      "size": 534,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/commoncapabilities/commoncapabilities-server.cfg",
-      "sha256": "3b24ae8b5cededbe729d0a938727db46ea2a01fe2d5e42463f525dadde921023",
-      "size": 22,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "config/coretweaks.cfg",
       "sha256": "4b34e1e17ae1aeab7f512a42284b360cb248fa521291fab78762d3a152ee68e8",
       "size": 17993,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/dsurround/dsurround.cfg",
-      "sha256": "3bfa6b92311997eafb63da80146eb78aed26702a691ca3cd638986abcba8806b",
-      "size": 9963,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1439,8 +1242,8 @@
     },
     {
       "path": "config/foamfix.cfg",
-      "sha256": "4434f411bdd289caef892b98b3493aa1a1c45af4d2876468a76fce9425155e58",
-      "size": 3229,
+      "sha256": "19b6650a1ab0bfc95950df5f94724a5fcdbc2473694dcaeed09d0183db0f77d2",
+      "size": 3228,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1481,14 +1284,14 @@
     },
     {
       "path": "config/hodgepodge.cfg",
-      "sha256": "77bcc34051133b2ce0996865bbe716f52066a9f304985693e3c3db85f5733ffe",
+      "sha256": "a14f2d5a9642370162d04d3ab812ca4229e3239a0508dab3ba1a4b54792966c1",
       "size": 75669,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/hodgepodgeEarly.properties",
-      "sha256": "799f2f415f6e962e361b05a5dbb17e0fc41a7aac7845ed5c2589aee7c5a69290",
+      "sha256": "8fe62c6b0f42b22528eba86b93a37b8774a2f9f7883dd376546c92eee65501cf",
       "size": 237,
       "side": "both",
       "policy": "overwrite"
@@ -1497,13 +1300,6 @@
       "path": "config/lwjgl3ify-early.json",
       "sha256": "3d04245c0dbb472b63de82fca5f18434bd8af2702bfe9a47b38935531acf70eb",
       "size": 3017,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/lwjgl3ify-relauncher.json",
-      "sha256": "2d6c9aabfd244f530c52b35a67eb0a29c3b57314c4dee8d698f41d26c290e1cb",
-      "size": 535,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1551,15 +1347,15 @@
     },
     {
       "path": "config/mobsinfo/MobRecipeLoader.cache",
-      "sha256": "8619dbb0fa6a773c6d512dbb51453ddd5075d6486f6aabbcb1fc2a98dd9bbaf3",
-      "size": 1861277,
+      "sha256": "08ae65bbe9e526f4f26a0bf1b5cc241b9a4c260972567889d361b161b03587a6",
+      "size": 1860987,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/mobsinfo/VillagerTradesLoader.cache",
-      "sha256": "fc1a7e9f541af3b90bb0d62b941fe428465f4a89371c4ef0bec5220d3cd664a9",
-      "size": 15749,
+      "sha256": "7ad066ede38d53a3868a2bc2ddd51b392b1f96a2fb842fc840d28741ed62d90c",
+      "size": 19276,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1593,15 +1389,15 @@
     },
     {
       "path": "config/notfine/notfine.cfg",
-      "sha256": "d64d87385001c82710e77963eec91b85d651f6c9875a514fa7d9d6219c87c432",
-      "size": 1400,
+      "sha256": "0cde478f58a4cc787cc58d6bc934bcdefcc5b907a3a70b3eb9b43cc8a59525c5",
+      "size": 1202,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/plasmovoice/client.cfg",
-      "sha256": "c276c1246bb02923073ba4ebca42023e945bd5b653b38d04cf95255dd62f1641",
-      "size": 2520,
+      "sha256": "fd5dcf82c2efe58679c41858e6316f50be02576d772de5669e9db6c575eba326",
+      "size": 2127,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1691,22 +1487,22 @@
     },
     {
       "path": "config/plasmovoice/server.cfg",
-      "sha256": "90d0dc9c7d4994046368e002e1eea2a702ed6753465f1f111ec37761355b9e7d",
+      "sha256": "2b08c445b384a7b57ebd4565620dd40af949a7ae23b77068f35b2b23b72a9d9f",
       "size": 4590,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/retromcrenewed/accessories.cfg",
-      "sha256": "83a882dc39920b455d13d4647ffb7fd823ed8530d4f1a6095cd7d089bfa4e984",
-      "size": 819,
+      "sha256": "a3221d990870310864a2bb66292ae4a9d8bec7cc7564457c186e3a128b57e9c7",
+      "size": 960,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/retromcrenewed/animals.cfg",
-      "sha256": "32993bcd62fed658e57019d3fac68c9afb20f7554a2c03eb43529644a289929d",
-      "size": 782,
+      "sha256": "e0e6ed41590cc7e71c0a4f465ace091394c3c6e6756b63991b73d4ebd1313123",
+      "size": 924,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1732,6 +1528,13 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/retromcrenewed/carry.cfg",
+      "sha256": "478fbbcdc84aa51b1277b660817e62da292721cc75896eac29991b7dc4811015",
+      "size": 841,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/retromcrenewed/caves.cfg",
       "sha256": "efe8d94f8d70d3d0860a12ab3ab2f8e0ff0674a2f77edcf4d710ee3d977de6dd",
       "size": 1237,
@@ -1749,6 +1552,13 @@
       "path": "config/retromcrenewed/commands.cfg",
       "sha256": "4a353f605ca5b14e3129339e86720262b2faa9fd972f571b3f392f7a70c21977",
       "size": 512,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
+      "path": "config/retromcrenewed/controls.cfg",
+      "sha256": "93edb1159ba9d3a19e6a976d34aef14ca7faeb3b704c05c999b46f9fd33245d5",
+      "size": 62,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1788,6 +1598,13 @@
       "policy": "overwrite"
     },
     {
+      "path": "config/retromcrenewed/gamepad.cfg",
+      "sha256": "8cffb9c44b5a05a56caf5459c165f721a1de92d45eb37661bdd86fe92d9ccc4a",
+      "size": 588,
+      "side": "both",
+      "policy": "overwrite"
+    },
+    {
       "path": "config/retromcrenewed/hud.cfg",
       "sha256": "0132dfa8f40f1d46d4da71568d6de39a6afe2f294ede29438ed228f868aa41c7",
       "size": 749,
@@ -1796,8 +1613,8 @@
     },
     {
       "path": "config/retromcrenewed/inventory.cfg",
-      "sha256": "9f741e74c98077d38a11a4128e0ea54d4b1efd9f90524b7331d1dec922099ad8",
-      "size": 748,
+      "sha256": "3b2d819a6fc42e0295b8c2744e44b6a57bfc919959b5f485520a9164da414522",
+      "size": 853,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1817,15 +1634,15 @@
     },
     {
       "path": "config/retromcrenewed/mobs.cfg",
-      "sha256": "ea0910ef9397c53e5d4aa08b22ff1d30a9e8b596a4264af550ef68bd22452ffe",
-      "size": 794,
+      "sha256": "2b4cf75120cb0939256bee2eb23e89aa53a3a3e7ed4ec007899fa239460765df",
+      "size": 972,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/retromcrenewed/movement.cfg",
-      "sha256": "8c8cac329d5b59abe6583bf910d358ed7f325323fbc8396f3fb8dee4d6106497",
-      "size": 1896,
+      "sha256": "002321c7e94c0f0b55aa795f2151aa1bf56bc8e009573394af3ce54b25448cfc",
+      "size": 1863,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1894,8 +1711,8 @@
     },
     {
       "path": "config/retromcrenewed/skins.cfg",
-      "sha256": "561dda812768b4946e6981b2ebc2f2aab1abbee9d4872b5ac4f7318213b2bdbb",
-      "size": 1010,
+      "sha256": "e77fb58ad0bc9cc96a00a90f54f3800ef64eba8217131e2ded18aff0750984bf",
+      "size": 1212,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1929,8 +1746,8 @@
     },
     {
       "path": "config/retromcrenewed/trees.cfg",
-      "sha256": "b52d9c51994586bc2f0255466dd82b2f1625fb5a3e3071f103b85720fa7020be",
-      "size": 810,
+      "sha256": "fcc584929d07f690bd424cdb372df753b829284bb591e5a2b60cda8ef809a591",
+      "size": 811,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1943,8 +1760,8 @@
     },
     {
       "path": "config/retromcrenewed/tweaks.cfg",
-      "sha256": "21d3f81ff3e30acbea18f38ff0b53b2346c9cbfa537e6fdf923659353864fc13",
-      "size": 3151,
+      "sha256": "7dfde4153060e36362f8cc5f7f17a6079640112416119da8c5dcba128625af3d",
+      "size": 3615,
       "side": "both",
       "policy": "overwrite"
     },
@@ -1985,8 +1802,8 @@
     },
     {
       "path": "config/retromcrenewed/workstations.cfg",
-      "sha256": "579cf11dbd39ed996e2d8440e0593b71178752d9de3719701284a7e8f219612c",
-      "size": 1622,
+      "sha256": "47fdce1e850f865a635c60879667e827fd6dd65db07152e58b6e66a3c9240620",
+      "size": 2086,
       "side": "both",
       "policy": "overwrite"
     },
@@ -2048,15 +1865,8 @@
     },
     {
       "path": "config/shaders.properties",
-      "sha256": "82d62e749e052c2724570beaa35bc403e58b3fd0157678731abe544512fd13ca",
-      "size": 348,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "config/sloppydeploader.cfg",
-      "sha256": "5412c3ccbc82a0e6263bd868e66da536ec2408000fdcaa619a537f29b9445730",
-      "size": 277,
+      "sha256": "d0cf5e7e1a536c8937f7d0960e4554d7068b1c57fd74eb9744ac8d1dc34e0692",
+      "size": 326,
       "side": "both",
       "policy": "overwrite"
     },
@@ -2069,7 +1879,7 @@
     },
     {
       "path": "config/splash.properties",
-      "sha256": "fff1fe2ef350bc39fe429c39bda5f79bb0bac026f1f873c5e39e76de3ed1acf6",
+      "sha256": "ef7124f4bd2d8aed03172abe57f4fbf7752fc1a5bebaee9f36c8d53f260b7f7c",
       "size": 325,
       "side": "both",
       "policy": "overwrite"
@@ -2118,15 +1928,15 @@
     },
     {
       "path": "config/waystones.cfg",
-      "sha256": "b3a24b5ae05799eecf281351663852acb44300f1f947441dc3598dcc2443a6c1",
-      "size": 11009,
+      "sha256": "78f53d871a31217964355d3e5fc5c5ad228d5738a50690cdfa2296b07c3bb903",
+      "size": 11017,
       "side": "both",
       "policy": "overwrite"
     },
     {
       "path": "config/xaerominimap.txt",
-      "sha256": "e86b4efa4c2d1e84bbea1233961cde1b5ba9f20ddf287a84d0cb904c888099c8",
-      "size": 2539,
+      "sha256": "770fc8b0d04cc88eb37332a5f18c65d16ae48aed036c2ab867d47c8cf09e4d1c",
+      "size": 2534,
       "side": "both",
       "policy": "create_only"
     },
@@ -2139,8 +1949,8 @@
     },
     {
       "path": "config/xaeroworldmap.txt",
-      "sha256": "021cffd55d865f1f73daedadbb4af2555503c9a7d6848df69edeb31eeda6a232",
-      "size": 516,
+      "sha256": "c764c7f1ad07e4edec2bef8f34a47a2be331c7f852533e9bc8988db8e9063ee3",
+      "size": 515,
       "side": "both",
       "policy": "create_only"
     },
@@ -2159,11 +1969,12 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/AutoUpdater-1.0.0-1.7.10-GMRS.jar",
-      "sha256": "c119823dae5eb1f298f131beb72415d347657bcd4b239447ee0ebabeaf22ea47",
-      "size": 127766,
+      "path": "mods/AutoUpdater-1.1.2-1.7.10-GMRS.jar",
+      "sha256": "1f03e6edba2ecfb75367a918789801d31fe7d3d6edcb7f37afa3d4ca466bd134",
+      "size": 134016,
       "side": "both",
-      "policy": "overwrite"
+      "policy": "overwrite",
+      "url": "https://github.com/MarryBye/AutoUpdater-1.7.10-GMRS/releases/download/1.1.2/AutoUpdater-1.1.2-1.7.10-GMRS.jar"
     },
     {
       "path": "mods/BetterAchievements-0.3.3.jar",
@@ -2250,9 +2061,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/Neorism-0.17.0-1.7.10-GMRS.jar",
-      "sha256": "8ea8ca17cb2dfe7c1fd846d2463f41457692d834871862b310e78b7da6364ba5",
-      "size": 12759721,
+      "path": "mods/Neorism-0.19.2-1.7.10-GMRS.jar",
+      "sha256": "09a988a154ba3fb2dba6d0e2a852ba7f64e73f081408226fb256b503464e8036",
+      "size": 12807044,
       "side": "both",
       "policy": "overwrite"
     },
@@ -2278,12 +2089,11 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar",
-      "sha256": "84813e1ff8ceaab55205da1527cabdcc330e21f046274c602430d66d456fd575",
-      "size": 243264149,
+      "path": "mods/RetroMCRenewed-1.6.6-1.7.10-GMRS.jar",
+      "sha256": "60dc3a4b2d7dd9244dc3aea90f4814dc61976758604ac7bbd0f352f1d0d2b623",
+      "size": 99339850,
       "side": "both",
-      "policy": "overwrite",
-      "url": "https://github.com/MarryBye/RetroMCRenewed-1.7.10-GMRS/releases/download/1.5.0/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar"
+      "policy": "overwrite"
     },
     {
       "path": "mods/SoundFilters-0.8_for_1.7.X.jar",
