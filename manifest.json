@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "packId": "gmrs-mage-the-ascension",
   "packName": "&5&lGMRS: Mage the Ascension",
-  "packVersion": "1.0.6",
-  "generatedAt": "2026-12-28T19:51:50Z",
-  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/912dbf0b612ba81918bcc653439dff1881d02295/",
-  "changelog": "+2 / ~0 / -7",
+  "packVersion": "1.0.7",
+  "generatedAt": "2026-12-28T20:06:06Z",
+  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/83cf486120aeb59c25678c052695086c7df9f295/",
+  "changelog": "+1 / ~0 / -1",
   "managedDirs": [
     "mods",
     "config",
@@ -56,6 +56,7 @@
     "mods/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar",
     "mods/RetroMCRenewed-1.6.6-1.7.10-GMRS.jar",
     "mods/aspectrecipeindex-1.1.5.jar",
+    "mods/larperthanwolves-1.0.0.jar",
     "mods/mobsinfo-0.6.0-GTNH.jar"
   ],
   "files": [
@@ -2329,9 +2330,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/larperthanwolves-1.0.0.jar",
-      "sha256": "d213554fc20ac65ec422588fd1fcd7459783a684666114a52facc2cf4131a22a",
-      "size": 21024102,
+      "path": "mods/larperthanwolves-1.0.1.jar",
+      "sha256": "957d4140921405c69bf395a670bc9286c54e11171a357fa83ae8118de1090d07",
+      "size": 21025249,
       "side": "both",
       "policy": "overwrite"
     },
