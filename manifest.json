@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "packId": "gmrs-mage-the-ascension",
   "packName": "&5&lGMRS: Mage the Ascension",
-  "packVersion": "1.0.5",
-  "generatedAt": "2026-12-27T20:28:04Z",
-  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/c57bf940a4b72deb3b90339234856945c88df1f4/",
-  "changelog": "+11 / ~19 / -0",
+  "packVersion": "1.0.6",
+  "generatedAt": "2026-12-28T19:51:50Z",
+  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/912dbf0b612ba81918bcc653439dff1881d02295/",
+  "changelog": "+2 / ~0 / -7",
   "managedDirs": [
     "mods",
     "config",
@@ -48,8 +48,15 @@
     "config/lwjgl3ify-relauncher.json",
     "config/sloppydeploader.cfg",
     "mods/AutoUpdater-1.0.0-1.7.10-GMRS.jar",
+    "mods/CodeChickenCore-1.5.3.jar",
+    "mods/NEIAddons-1.18.5.jar",
+    "mods/NEIIntegration-1.5.3.jar",
     "mods/Neorism-0.17.0-1.7.10-GMRS.jar",
-    "mods/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar"
+    "mods/NotEnoughItems-2.9.38-GTNH.jar",
+    "mods/RetroMCRenewed-1.5.0-1.7.10-GMRS.jar",
+    "mods/RetroMCRenewed-1.6.6-1.7.10-GMRS.jar",
+    "mods/aspectrecipeindex-1.1.5.jar",
+    "mods/mobsinfo-0.6.0-GTNH.jar"
   ],
   "files": [
     {
@@ -2077,13 +2084,6 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/CodeChickenCore-1.5.3.jar",
-      "sha256": "95f40043e641c6a68b0055b11df956c3e10770f50a79d7a80fd83a065ec80594",
-      "size": 454500,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "mods/DummyCore-1.21.0.jar",
       "sha256": "8221d142dc547d1cda13b2ddb73ff5ad9abdff8a6f3f1997d82532b4099a8bda",
       "size": 102065,
@@ -2119,30 +2119,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/NEIAddons-1.18.5.jar",
-      "sha256": "39576cd0accb129ac34b4d4f29eb43551e30a25d12f99ef172a98684ed89ac53",
-      "size": 153251,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "mods/NEIIntegration-1.5.3.jar",
-      "sha256": "dcb47385a4c5cb4e01e1a6464285b581e565dbee0a6d8e4166c6c5b4eb1e53d5",
-      "size": 159094,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "mods/Neorism-0.19.2-1.7.10-GMRS.jar",
       "sha256": "09a988a154ba3fb2dba6d0e2a852ba7f64e73f081408226fb256b503464e8036",
       "size": 12807044,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
-      "path": "mods/NotEnoughItems-2.9.38-GTNH.jar",
-      "sha256": "263c9d698a8c81b67b37868784260d1b15b2005644e0f03824809fb50263f3b8",
-      "size": 1907643,
       "side": "both",
       "policy": "overwrite"
     },
@@ -2161,9 +2140,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/RetroMCRenewed-1.6.6-1.7.10-GMRS.jar",
-      "sha256": "60dc3a4b2d7dd9244dc3aea90f4814dc61976758604ac7bbd0f352f1d0d2b623",
-      "size": 99339850,
+      "path": "mods/RetroMCRenewed-1.7.1-1.7.10-GMRS.jar",
+      "sha256": "5e42767adc4e842d1bb6b0d67cc3689a155fc9604f925973feb0ca8e0bae0bde",
+      "size": 100803487,
       "side": "both",
       "policy": "overwrite"
     },
@@ -2308,13 +2287,6 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/aspectrecipeindex-1.1.5.jar",
-      "sha256": "cd9d6559016334b1f8c72bc4a54837d589c1c7ff6b16d7eabc3414efc4ca4c83",
-      "size": 167210,
-      "side": "both",
-      "policy": "overwrite"
-    },
-    {
       "path": "mods/bugtorch-1.2.14-GTNH.jar",
       "sha256": "b5604dffa58f4b91309d2fd6746bfb46f501b392bdf3a0144ad1040fd437696f",
       "size": 138968,
@@ -2357,16 +2329,16 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/lwjgl3ify-3.1.3.jar",
-      "sha256": "45a20365c4675a0dbfede1e99540e60350167a34c467a8a96aa913224e074a87",
-      "size": 8284571,
+      "path": "mods/larperthanwolves-1.0.0.jar",
+      "sha256": "d213554fc20ac65ec422588fd1fcd7459783a684666114a52facc2cf4131a22a",
+      "size": 21024102,
       "side": "both",
       "policy": "overwrite"
     },
     {
-      "path": "mods/mobsinfo-0.6.0-GTNH.jar",
-      "sha256": "32635cb0ed072bed35ddd95a09955f49e470cf5bbc04ed062ca904c9b611e377",
-      "size": 492389,
+      "path": "mods/lwjgl3ify-3.1.3.jar",
+      "sha256": "45a20365c4675a0dbfede1e99540e60350167a34c467a8a96aa913224e074a87",
+      "size": 8284571,
       "side": "both",
       "policy": "overwrite"
     },
