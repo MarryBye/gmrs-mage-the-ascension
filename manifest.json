@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "packId": "gmrs-mage-the-ascension",
   "packName": "&5&lGMRS: Mage the Ascension",
-  "packVersion": "1.0.9",
-  "generatedAt": "2026-12-29T17:44:01Z",
-  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/12529c6a303f0bc35f6e746b3aef5b6f3fb84178/",
+  "packVersion": "1.0.10",
+  "generatedAt": "2026-12-30T16:47:04Z",
+  "baseUrl": "https://raw.githubusercontent.com/MarryBye/gmrs-mage-the-ascension/a3d69628931f047aba0d64a1ac0c83b787764f1d/",
   "changelog": "+1 / ~0 / -1",
   "managedDirs": [
     "mods",
@@ -60,7 +60,8 @@
     "mods/aspectrecipeindex-1.1.5.jar",
     "mods/larperthanwolves-1.0.0.jar",
     "mods/mobsinfo-0.6.0-GTNH.jar",
-    "mods/wodtabletop-1.3.1.jar"
+    "mods/wodtabletop-1.3.1.jar",
+    "mods/wodtabletop-1.4.0.jar"
   ],
   "files": [
     {
@@ -2403,9 +2404,9 @@
       "policy": "overwrite"
     },
     {
-      "path": "mods/wodtabletop-1.4.0.jar",
-      "sha256": "56e3916ae1a7ccd087254465507b73ba054416fe1f00ac448f782eba639040df",
-      "size": 17483304,
+      "path": "mods/wodtabletop-1.5.1.jar",
+      "sha256": "9e81d0ad3dd4291f18b8307a6e7d29e957270590b1505c0a5afa6facb610c901",
+      "size": 17243165,
       "side": "both",
       "policy": "overwrite"
     },
